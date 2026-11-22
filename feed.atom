@@ -1,10 +1,246 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-15T04:43:04.274Z</id>
+    <id>urn:2026-11-22T04:58:02.694Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-15T04:43:04.274Z</updated>
+    <updated>2026-11-22T04:58:02.694Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Decoding base64 email attachments: a speed ranking of programming languages]]></title>
+        <id>http://lemire.me/blog/?p=23688</id>
+        <link href="https://lemire.me/blog/2026/11/20/decoding-base64-email-attachments/"/>
+        <updated>2026-11-20T12:37:52.000Z</updated>
+        <summary type="html"><![CDATA[Email attachments are base64. So are cryptographic PEM certificates. In both cases the text is broken into lines, 76 characters for email and 64 for PEM. Skipping line endings sounds trivial. Yet many fast decoders only work on uninterrupted base64. As soon as they meet a line break, they fall back to a slow path. … Continue reading Decoding base64 email attachments: a speed ranking of programming languages]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup]]></title>
+        <id>https://huggingface.co/blog/inkling2mini</id>
+        <link href="https://huggingface.co/blog/inkling2mini"/>
+        <updated>2026-11-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost]]></title>
+        <id>https://huggingface.co/blog/harness-adapters-at-scale</id>
+        <link href="https://huggingface.co/blog/harness-adapters-at-scale"/>
+        <updated>2026-11-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lab updates]]></title>
+        <id>https://curiouscoding.nl/slides/lab-updates/</id>
+        <link href="https://curiouscoding.nl/slides/lab-updates/"/>
+        <updated>2026-11-19T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Spring 2026
+ 
+ 
+ Link to heading
+ 
+
+
+ Bioinformatics software
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Bioinformatics theory
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Algorithm engineering
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Misc
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Autumn 2026
+ 
+ 
+ Link to heading
+ 
+
+
+ Bioinformatics software
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Bioinformatics theory
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Algorithm engineering
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Student projects
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Grants and travel
+ 
+ 
+ Link to heading
+ 
+
+
+
+
+
+ Teaching
+ 
+ 
+ Link to heading]]></summary>
+        <author>
+            <name>home on CuriousCoding</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency]]></title>
+        <id>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</id>
+        <link href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"/>
+        <updated>2026-11-18T19:54:56.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by RadixArk on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Java4Shell: when base64 decoding leads to remote code execution?]]></title>
+        <id>http://lemire.me/blog/?p=23680</id>
+        <link href="https://lemire.me/blog/2026/11/18/java4shell-when-base64-decoding-leads-to-remote-code-execution/"/>
+        <updated>2026-11-18T19:43:03.000Z</updated>
+        <summary type="html"><![CDATA[Let us start with an example that triggers the issue. byte[] src = ("A".repeat(128) + "=").getBytes(StandardCharsets.US_ASCII); Base64.getDecoder().decode(src); One hundred and twenty-eight letters A and one =. The string is not valid base64, and a correct decoder rejects it. OpenJDK writes past the end of the array anyway. The bug is CVE-2026-114938. It has been in … Continue reading Java4Shell: when base64 decoding leads to remote code execution?]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why your fine-tuning job takes longer than the FLOPs say]]></title>
+        <id>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</id>
+        <link href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"/>
+        <updated>2026-11-18T18:53:43.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Dharma-AI on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Time-Series Models in the Streamhouse: A New Frontier and Use Cases]]></title>
+        <id>https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse</id>
+        <link href="https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse"/>
+        <updated>2026-11-18T15:00:23.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by IBM Research on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers]]></title>
+        <id>https://huggingface.co/blog/moe-expert-streaming</id>
+        <link href="https://huggingface.co/blog/moe-expert-streaming"/>
+        <updated>2026-11-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rumble-2-Flash: an open 0.5B speech model for 40+ languages]]></title>
+        <id>https://huggingface.co/blog/rumble-2-flash</id>
+        <link href="https://huggingface.co/blog/rumble-2-flash"/>
+        <updated>2026-11-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Engineering AI Discover]]></title>
+        <id>https://medium.com/p/e244944cdc38</id>
+        <link href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4"/>
+        <updated>2026-11-17T17:01:02.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cognitive radius]]></title>
+        <id>http://lemire.me/blog/?p=23152</id>
+        <link href="https://lemire.me/blog/2026/11/16/cognitive-radius/"/>
+        <updated>2026-11-16T16:51:07.000Z</updated>
+        <summary type="html"><![CDATA[The most interesting change AI brings to software work is not faster coding. It is the expansion of context or range… what I call radius. For decades the job was defined by the limits of what one person could hold in their head. You tended to specialize. You got good at one or two systems, … Continue reading Cognitive radius]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugging Face and OpenRouter join forces to make open-weight models easy to run]]></title>
+        <id>https://huggingface.co/blog/openrouter</id>
+        <link href="https://huggingface.co/blog/openrouter"/>
+        <updated>2026-11-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Reading JSON at 277 GB/s in Python]]></title>
         <id>http://lemire.me/blog/?p=23149</id>
@@ -252,7 +488,7 @@ archive. This printout dominates extrac…]]></summary>
         <id>http://lemire.me/blog/?p=23113</id>
         <link href="https://lemire.me/blog/2026/11/04/open-source-as-a-research-method/"/>
         <updated>2026-11-04T12:48:24.000Z</updated>
-        <summary type="html"><![CDATA[Many people still picture innovation as a line. The professor thinks and publishes. The engineer reads the paper and designs a product. The customer consumes it. It rarely works that way. The industrial revolution was not set off by professors writing papers. It was driven by demand for cheap and better clothing for the masses. … Continue reading Open source as a research method]]></summary>
+        <summary type="html"><![CDATA[Many people still picture innovation as a line. The professor thinks and publishes. The engineer reads the paper and designs a product. The customer consumes it. It rarely works that way. The industrial revolution was not set off by professors writing papers. It was driven by demand for cheaper and better clothing for the masses. … Continue reading Open source as a research method]]></summary>
         <author>
             <name>Daniel Lemire</name>
         </author>
@@ -304,18 +540,15 @@ archive. This printout dominates extrac…]]></summary>
         <updated>2026-11-01T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[I’m giving away these (physical) books in readable conditions in Bengaluru, India. Please contact me if you want any of them, and can meet me or get them picked up. Struck out ones are already given away.
 Fiction#
-Less — Andrew Sean Greer
 Half of a Yellow Sun — Chimamanda Ngozi Adichie
 Dance Dance Dance — Haruki Murakami
 There’s Gunpowder in the Air — Manoranjan Byapari
 Fragile Things — Neil Gaiman
 Trigger Warning — Neil Gaiman
-The Guide — R. K. Narayan
 Black Man — Richard Morgan
 Market Forces — Richard Morgan
 The Invisible Life of Addie LaRue — V. E. Schwab
-नमक का दरोगा — मुंशी प्रेमचंद
-सर्वश्रेष्ठ कहानिया — मुंशी प्रेमचंद
+Less — Andrew Sean Greer
 River of Smoke — Amitav Ghosh
 Sea of Poppies — Amitav Ghosh
 The Calcutta Chromosome — Amitav Ghosh
@@ -323,14 +556,15 @@ Contact — Carl Sagan
 Black Hills — Dan Simmons
 Olympos — Dan Simmons
 Eleanor & Park — Rainbow Rowell
+The Guide — R. K. Narayan
+नमक का दरोगा — मुंशी प्रेमचंद
+सर्वश्रेष्ठ कहानिया — मुंशी प्रेमचंद
 Nonfiction#
 Twitterature — Alexander Aciman and Emmett Rensin
 The Goal — Eliyahu M. Goldratt
 Bob Marley: Easy Skanking — Garry Steckles
 Marketing Management — Philip Kotler and Kevin Lane Keller
 Marketing Management: Indian Cases — Philip Kotler, Kevin Lane Keller, and Mithileshwar Jha
-The Dilbert Principle — Scott Adams
-The Second Sex — Simone de Beauvoir
 Services Marketing — Valarie A. Zeithaml, Mary Jo Bitner, Dwayne D. Gremler, and Ajay Pandit
 The Fabric of the Cosmos — Brian Greene
 Glimpses of World History — Jawaharlal Nehru
@@ -338,6 +572,8 @@ The Tipping Point — Malcolm Gladwell
 India After Gandhi — Ramachandra Guha
 Surely You’re Joking, Mr. Feynman! — Richard P. Feynman
 The Pleasure of Finding Things Out — Richard P. Feynman
+The Dilbert Principle — Scott Adams
+The Second Sex — Simone de Beauvoir
 Machine Learning — Tom M. Mitchell
 
 Thanks for reading this post via feed. Feeds are great, and you're great for using them. ♥
@@ -553,123 +789,6 @@ NOTE: We recommend that you install and use the latest version of choosenim, v0.
         <updated>2026-10-23T18:32:51.000Z</updated>
         <author>
             <name>Netflix Technology Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Does Your Model Run on AWS Trainium? Look It Up]]></title>
-        <id>https://huggingface.co/blog/torch-neuronx-model-support</id>
-        <link href="https://huggingface.co/blog/torch-neuronx-model-support"/>
-        <updated>2026-10-23T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox]]></title>
-        <id>https://huggingface.co/blog/microsoft/thinkingbox-training</id>
-        <link href="https://huggingface.co/blog/microsoft/thinkingbox-training"/>
-        <updated>2026-10-22T22:24:34.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Microsoft on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Single-tenant Titus: VM-level isolation on a multi-tenant container platform]]></title>
-        <id>https://medium.com/p/6d8b1909d163</id>
-        <link href="https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163?source=rss----2615bd06b42e---4"/>
-        <updated>2026-10-22T22:19:12.000Z</updated>
-        <author>
-            <name>Netflix Technology Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications]]></title>
-        <id>https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization</id>
-        <link href="https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization"/>
-        <updated>2026-10-21T17:35:36.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Dharma-AI on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.]]></title>
-        <id>https://huggingface.co/blog/amazon/profiling-torchneuron-part-1</id>
-        <link href="https://huggingface.co/blog/amazon/profiling-torchneuron-part-1"/>
-        <updated>2026-10-21T16:04:43.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Amazon on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hugging Face ❤️ TorchTPU: TPUs, Natively]]></title>
-        <id>https://huggingface.co/blog/hf-torchtpu</id>
-        <link href="https://huggingface.co/blog/hf-torchtpu"/>
-        <updated>2026-10-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms]]></title>
-        <id>https://huggingface.co/blog/anylanguagemodel-1-0</id>
-        <link href="https://huggingface.co/blog/anylanguagemodel-1-0"/>
-        <updated>2026-10-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MPS in PyTorch 2.15]]></title>
-        <id>https://huggingface.co/blog/mps-pytorch-2-15</id>
-        <link href="https://huggingface.co/blog/mps-pytorch-2-15"/>
-        <updated>2026-10-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TorchNeuron: running HF models on AWS Trainium is easier than ever]]></title>
-        <id>https://huggingface.co/blog/hf-torchneuron</id>
-        <link href="https://huggingface.co/blog/hf-torchneuron"/>
-        <updated>2026-10-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Decoding base64 in Python at 10 gigabytes per second]]></title>
-        <id>http://lemire.me/blog/?p=23075</id>
-        <link href="https://lemire.me/blog/2026/10/17/decoding-base64-in-python-at-10-gigabytes-per-second/"/>
-        <updated>2026-10-17T04:40:34.000Z</updated>
-        <summary type="html"><![CDATA[We sometimes need to convert binary data to text. For example, your emails must be stored as text files. Naïvely, you could just use a string of 0 and 1, but it would mean using one character per bit. We can do better by using 64 ASCII characters: all letters, all numbers, plus a few … Continue reading Decoding base64 in Python at 10 gigabytes per second]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[On Giving Up]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed"/>
-        <updated>2026-10-17T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Today in the drum class, I gave up playing the song I was practicing. I had already spent three days learning it, and still couldn’t play it properly. In particular, I couldn’t keep the right tempo. I realized that I shouldn’t try anymore, and decided to give up on it.
-
-
-Work Hard, Dream Big, Never Give Up1
-
-I am largely an autodidact in many interests of my life. I taught myself programming, reading music, running etc by reading books, watching videos, listening to people. A big part of learning by oneself is knowing when to give up. There are many things in my life that I’ve walked way from. Let me list a few2:
-Playing video games
-
-As I child I loved playing video games, but upon growing up I decided to stop. I realized that they were too addictive for me, and for the kind of person I am…]]></summary>
-        <author>
-            <name>Notes on abhinavsarkar.net</name>
         </author>
     </entry>
 </feed>

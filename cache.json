@@ -39,6 +39,16 @@
       "siteUrl": "https://netflixtechblog.com?source=rss----2615bd06b42e---4",
       "articles": [
         {
+          "id": "https://medium.com/p/e244944cdc38",
+          "author": "Netflix Technology Blog",
+          "description": "",
+          "link": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4",
+          "publishedOn": "2026-11-17T17:01:02.000Z",
+          "wordCount": null,
+          "title": "Engineering AI Discover",
+          "imageUrl": null
+        },
+        {
           "id": "https://medium.com/p/d7d85859d808",
           "author": "Netflix Technology Blog",
           "description": "",
@@ -76,16 +86,6 @@
           "publishedOn": "2026-10-23T18:32:51.000Z",
           "wordCount": null,
           "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/6d8b1909d163",
-          "author": "Netflix Technology Blog",
-          "description": "",
-          "link": "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163?source=rss----2615bd06b42e---4",
-          "publishedOn": "2026-10-22T22:19:12.000Z",
-          "wordCount": null,
-          "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
           "imageUrl": null
         }
       ]
@@ -162,12 +162,92 @@
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
         {
+          "id": "https://huggingface.co/blog/inkling2mini",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/inkling2mini",
+          "publishedOn": "2026-11-20T00:00:00.000Z",
+          "wordCount": 3714,
+          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+          "imageUrl": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/harness-adapters-at-scale",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+          "publishedOn": "2026-11-20T00:00:00.000Z",
+          "wordCount": 5760,
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "imageUrl": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+          "author": null,
+          "description": "A Blog post by RadixArk on Hugging Face",
+          "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+          "publishedOn": "2026-11-18T19:54:56.000Z",
+          "wordCount": 1562,
+          "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+          "author": null,
+          "description": "A Blog post by Dharma-AI on Hugging Face",
+          "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+          "publishedOn": "2026-11-18T18:53:43.000Z",
+          "wordCount": 2488,
+          "title": "Why your fine-tuning job takes longer than the FLOPs say",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+          "author": null,
+          "description": "A Blog post by IBM Research on Hugging Face",
+          "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+          "publishedOn": "2026-11-18T15:00:23.000Z",
+          "wordCount": 3096,
+          "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/yf6E9vJHIkGHG_toGSasb.gif"
+        },
+        {
+          "id": "https://huggingface.co/blog/moe-expert-streaming",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/moe-expert-streaming",
+          "publishedOn": "2026-11-18T00:00:00.000Z",
+          "wordCount": 2892,
+          "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+          "imageUrl": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/rumble-2-flash",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/rumble-2-flash",
+          "publishedOn": "2026-11-18T00:00:00.000Z",
+          "wordCount": 1305,
+          "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+          "imageUrl": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/openrouter",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/openrouter",
+          "publishedOn": "2026-11-16T00:00:00.000Z",
+          "wordCount": 1760,
+          "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+          "imageUrl": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg"
+        },
+        {
           "id": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
           "author": null,
           "description": "A Blog post by NVIDIA on Hugging Face",
           "link": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
           "publishedOn": "2026-11-13T18:00:39.000Z",
-          "wordCount": 2367,
+          "wordCount": 2609,
           "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6abfe9e7d7cf09a9b38ef308/HFZWtQ2i9VN_agjeUw2HB.gif"
         },
@@ -177,7 +257,7 @@
           "description": "A Blog post by Ai2 on Hugging Face",
           "link": "https://huggingface.co/blog/allenai/xybench",
           "publishedOn": "2026-11-13T17:02:35.000Z",
-          "wordCount": 1664,
+          "wordCount": 1771,
           "title": "XYBench: Helping with the problem behind the question",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/aOWdQgZ8ioJcx9Eii4iob.png"
         },
@@ -187,7 +267,7 @@
           "description": "A Blog post by ggml-org on Hugging Face",
           "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
           "publishedOn": "2026-11-13T14:05:22.000Z",
-          "wordCount": 1199,
+          "wordCount": 1363,
           "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/63148d3b996c52bf0142cdbe/2PgU1GxpJX_LVORaP2RRy.png"
         },
@@ -197,7 +277,7 @@
           "description": "A Blog post by IBM Granite on Hugging Face",
           "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
           "publishedOn": "2026-11-12T19:07:35.000Z",
-          "wordCount": 2530,
+          "wordCount": 2734,
           "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/6KFZDHIJkxpICiErHLqAw.gif"
         },
@@ -207,7 +287,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/3d-lora-finetuning",
           "publishedOn": "2026-11-12T00:00:00.000Z",
-          "wordCount": 4431,
+          "wordCount": 4570,
           "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
           "imageUrl": "https://huggingface.co/blog/assets/3d-lora-finetuning/thumbnail.gif"
         },
@@ -217,7 +297,7 @@
           "description": "A Blog post by QVAC on Hugging Face",
           "link": "https://huggingface.co/blog/qvac/botpsy",
           "publishedOn": "2026-11-11T05:01:16.000Z",
-          "wordCount": 4005,
+          "wordCount": 4112,
           "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png"
         },
@@ -227,7 +307,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/token-pooling",
           "publishedOn": "2026-11-11T00:00:00.000Z",
-          "wordCount": 3157,
+          "wordCount": 3264,
           "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
           "imageUrl": "https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png"
         },
@@ -237,7 +317,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/hub-gcp-marketplace",
           "publishedOn": "2026-11-10T00:00:00.000Z",
-          "wordCount": 1133,
+          "wordCount": 1246,
           "title": "Pay for Hugging Face Hub with your Google Cloud Account",
           "imageUrl": "https://huggingface.co/blog/assets/hub-gcp-marketplace/thumbnail.jpg"
         },
@@ -247,7 +327,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/decision",
           "publishedOn": "2026-11-10T00:00:00.000Z",
-          "wordCount": 3710,
+          "wordCount": 4039,
           "title": "Decision Models in Hugging Face",
           "imageUrl": "https://huggingface.co/blog/assets/decision/thumbnail.png"
         },
@@ -257,7 +337,7 @@
           "description": "A Blog post by Amazon on Hugging Face",
           "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
           "publishedOn": "2026-11-09T12:34:29.000Z",
-          "wordCount": 2458,
+          "wordCount": 2565,
           "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png"
         },
@@ -267,7 +347,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
           "publishedOn": "2026-11-06T00:00:00.000Z",
-          "wordCount": 812,
+          "wordCount": 915,
           "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
           "imageUrl": "https://huggingface.co/blog/assets/open-asr-leaderboard-liva/thumbnail.png"
         },
@@ -277,7 +357,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/phonon-tts",
           "publishedOn": "2026-11-05T00:00:00.000Z",
-          "wordCount": 2143,
+          "wordCount": 2246,
           "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
           "imageUrl": "https://huggingface.co/blog/assets/phonon-closer-look/thumbnail.png"
         },
@@ -287,7 +367,7 @@
           "description": "A Blog post by Dharma-AI on Hugging Face",
           "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
           "publishedOn": "2026-11-04T17:50:10.000Z",
-          "wordCount": 2484,
+          "wordCount": 2590,
           "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png"
         },
@@ -297,7 +377,7 @@
           "description": "A Blog post by IBM Research on Hugging Face",
           "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
           "publishedOn": "2026-11-03T16:35:36.000Z",
-          "wordCount": 2430,
+          "wordCount": 2541,
           "title": "Palette: teaching a small model to build decks in your design language",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/63890e3843d8b0797a0ad606/5pHD09UHuAK-6OyKGKimD.png"
         },
@@ -307,7 +387,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/cwe-bench",
           "publishedOn": "2026-11-03T00:00:00.000Z",
-          "wordCount": 1200,
+          "wordCount": 1307,
           "title": "CWE-bench v2: More coverage, quality, and transparency",
           "imageUrl": "https://huggingface.co/blog/assets/cwe-bench/thumbnail.jpg"
         },
@@ -317,7 +397,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/transformers-mic",
           "publishedOn": "2026-11-03T00:00:00.000Z",
-          "wordCount": 2086,
+          "wordCount": 2191,
           "title": "Transformers Model Integration Contracts",
           "imageUrl": "https://huggingface.co/blog/assets/transformers-mic/mic-logo.png"
         },
@@ -327,7 +407,7 @@
           "description": "A Blog post by IBM Granite on Hugging Face",
           "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
           "publishedOn": "2026-10-29T13:37:07.000Z",
-          "wordCount": 899,
+          "wordCount": 1006,
           "title": "Granite Switch 4.1.1 — Update models like you update software",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/az6afuuoAkyiMImufSePe.png"
         },
@@ -337,7 +417,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/announcing-project-protostar",
           "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 2208,
+          "wordCount": 2315,
           "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
           "imageUrl": "https://huggingface.co/blog/assets/announcing-project-protostar/thumbnail.jpg"
         },
@@ -347,7 +427,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/mistral-large4",
           "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 3035,
+          "wordCount": 3147,
           "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
           "imageUrl": "https://huggingface.co/blog/assets/ml4/thumbnail.png"
         },
@@ -357,7 +437,7 @@
           "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
           "link": "https://huggingface.co/blog/anydecisionmodel",
           "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 3152,
+          "wordCount": 3253,
           "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
           "imageUrl": "https://huggingface.co/blog/assets/anydecisionmodel/banner.png"
         },
@@ -367,89 +447,9 @@
           "description": "A Blog post by Liquid AI on Hugging Face",
           "link": "https://huggingface.co/blog/LiquidAI/lfm3",
           "publishedOn": "2026-10-27T17:16:52.000Z",
-          "wordCount": 4203,
+          "wordCount": 4308,
           "title": "Build specialized multimodal models with LFM3",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/wEKXxH6qGa7vmHjn5KA-W.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/torch-neuronx-model-support",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/torch-neuronx-model-support",
-          "publishedOn": "2026-10-23T00:00:00.000Z",
-          "wordCount": 1073,
-          "title": "Does Your Model Run on AWS Trainium? Look It Up",
-          "imageUrl": "https://huggingface.co/blog/assets/torch-neuronx-model-support/thumbnail.jpg"
-        },
-        {
-          "id": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-          "author": null,
-          "description": "A Blog post by Microsoft on Hugging Face",
-          "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-          "publishedOn": "2026-10-22T22:24:34.000Z",
-          "wordCount": 4381,
-          "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64b8491203124195cd795cad/oS8I8qx7iBS8EcNIXR3q9.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-          "author": null,
-          "description": "A Blog post by Dharma-AI on Hugging Face",
-          "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-          "publishedOn": "2026-10-21T17:35:36.000Z",
-          "wordCount": 2807,
-          "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/OWGtXjnbBov-7SI_04o4z.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-          "author": null,
-          "description": "A Blog post by Amazon on Hugging Face",
-          "link": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-          "publishedOn": "2026-10-21T16:04:43.000Z",
-          "wordCount": 2177,
-          "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6ac67ea29579ea34f1f7e470/hEodPVvQZI24jETLbPooP.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/hf-torchtpu",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/hf-torchtpu",
-          "publishedOn": "2026-10-20T00:00:00.000Z",
-          "wordCount": 1566,
-          "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-          "imageUrl": "https://huggingface.co/blog/assets/hf-torchtpu/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/anylanguagemodel-1-0",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/anylanguagemodel-1-0",
-          "publishedOn": "2026-10-20T00:00:00.000Z",
-          "wordCount": 1283,
-          "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
-          "imageUrl": "https://huggingface.co/blog/assets/anylanguagemodel-1-0/banner.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/mps-pytorch-2-15",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/mps-pytorch-2-15",
-          "publishedOn": "2026-10-20T00:00:00.000Z",
-          "wordCount": 2573,
-          "title": "MPS in PyTorch 2.15",
-          "imageUrl": "https://huggingface.co/blog/assets/mps-pytorch-2-15/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/hf-torchneuron",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/hf-torchneuron",
-          "publishedOn": "2026-10-19T00:00:00.000Z",
-          "wordCount": 1975,
-          "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
-          "imageUrl": "https://huggingface.co/blog/assets/hf-torchneuron/thumbnail.png"
         }
       ]
     },
@@ -524,7 +524,7 @@
         {
           "id": "https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed",
           "author": null,
-          "description": "I’m giving away these (physical) books in readable conditions in Bengaluru, India. Please contact me if you want any of them, and can meet me or get them picked up. Struck out ones are already given away.\nFiction#\nLess — Andrew Sean Greer\nHalf of a Yellow Sun — Chimamanda Ngozi Adichie\nDance Dance Dance — Haruki Murakami\nThere’s Gunpowder in the Air — Manoranjan Byapari\nFragile Things — Neil Gaiman\nTrigger Warning — Neil Gaiman\nThe Guide — R. K. Narayan\nBlack Man — Richard Morgan\nMarket Forces — Richard Morgan\nThe Invisible Life of Addie LaRue — V. E. Schwab\nनमक का दरोगा — मुंशी प्रेमचंद\nसर्वश्रेष्ठ कहानिया — मुंशी प्रेमचंद\nRiver of Smoke — Amitav Ghosh\nSea of Poppies — Amitav Ghosh\nThe Calcutta Chromosome — Amitav Ghosh\nContact — Carl Sagan\nBlack Hills — Dan Simmons\nOlympos — Dan Simmons\nEleanor & Park — Rainbow Rowell\nNonfiction#\nTwitterature — Alexander Aciman and Emmett Rensin\nThe Goal — Eliyahu M. Goldratt\nBob Marley: Easy Skanking — Garry Steckles\nMarketing Management — Philip Kotler and Kevin Lane Keller\nMarketing Management: Indian Cases — Philip Kotler, Kevin Lane Keller, and Mithileshwar Jha\nThe Dilbert Principle — Scott Adams\nThe Second Sex — Simone de Beauvoir\nServices Marketing — Valarie A. Zeithaml, Mary Jo Bitner, Dwayne D. Gremler, and Ajay Pandit\nThe Fabric of the Cosmos — Brian Greene\nGlimpses of World History — Jawaharlal Nehru\nThe Tipping Point — Malcolm Gladwell\nIndia After Gandhi — Ramachandra Guha\nSurely You’re Joking, Mr. Feynman! — Richard P. Feynman\nThe Pleasure of Finding Things Out — Richard P. Feynman\nMachine Learning — Tom M. Mitchell\n\nThanks for reading this post via feed. Feeds are great, and you're great for using them. ♥\nThis post was originally published on abhinavsarkar.net.\nLike, repost, or comment on:\n\n\n\n\nMy website\n\nRead more of my posts and notes.",
+          "description": "I’m giving away these (physical) books in readable conditions in Bengaluru, India. Please contact me if you want any of them, and can meet me or get them picked up. Struck out ones are already given away.\nFiction#\nHalf of a Yellow Sun — Chimamanda Ngozi Adichie\nDance Dance Dance — Haruki Murakami\nThere’s Gunpowder in the Air — Manoranjan Byapari\nFragile Things — Neil Gaiman\nTrigger Warning — Neil Gaiman\nBlack Man — Richard Morgan\nMarket Forces — Richard Morgan\nThe Invisible Life of Addie LaRue — V. E. Schwab\nLess — Andrew Sean Greer\nRiver of Smoke — Amitav Ghosh\nSea of Poppies — Amitav Ghosh\nThe Calcutta Chromosome — Amitav Ghosh\nContact — Carl Sagan\nBlack Hills — Dan Simmons\nOlympos — Dan Simmons\nEleanor & Park — Rainbow Rowell\nThe Guide — R. K. Narayan\nनमक का दरोगा — मुंशी प्रेमचंद\nसर्वश्रेष्ठ कहानिया — मुंशी प्रेमचंद\nNonfiction#\nTwitterature — Alexander Aciman and Emmett Rensin\nThe Goal — Eliyahu M. Goldratt\nBob Marley: Easy Skanking — Garry Steckles\nMarketing Management — Philip Kotler and Kevin Lane Keller\nMarketing Management: Indian Cases — Philip Kotler, Kevin Lane Keller, and Mithileshwar Jha\nServices Marketing — Valarie A. Zeithaml, Mary Jo Bitner, Dwayne D. Gremler, and Ajay Pandit\nThe Fabric of the Cosmos — Brian Greene\nGlimpses of World History — Jawaharlal Nehru\nThe Tipping Point — Malcolm Gladwell\nIndia After Gandhi — Ramachandra Guha\nSurely You’re Joking, Mr. Feynman! — Richard P. Feynman\nThe Pleasure of Finding Things Out — Richard P. Feynman\nThe Dilbert Principle — Scott Adams\nThe Second Sex — Simone de Beauvoir\nMachine Learning — Tom M. Mitchell\n\nThanks for reading this post via feed. Feeds are great, and you're great for using them. ♥\nThis post was originally published on abhinavsarkar.net.\nLike, repost, or comment on:\n\n\n\n\nMy website\n\nRead more of my posts and notes.",
           "link": "https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed",
           "publishedOn": "2026-11-01T00:00:00.000Z",
           "wordCount": null,
@@ -540,16 +540,6 @@
           "wordCount": 757,
           "title": "Extending BlogShake with Per-Tag Atom Feeds",
           "imageUrl": null
-        },
-        {
-          "id": "https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed",
-          "author": null,
-          "description": "Today in the drum class, I gave up playing the song I was practicing. I had already spent three days learning it, and still couldn’t play it properly. In particular, I couldn’t keep the right tempo. I realized that I shouldn’t try anymore, and decided to give up on it.\n\n\nWork Hard, Dream Big, Never Give Up1\n\nI am largely an autodidact in many interests of my life. I taught myself programming, reading music, running etc by reading books, watching videos, listening to people. A big part of learning by oneself is knowing when to give up. There are many things in my life that I’ve walked way from. Let me list a few2:\nPlaying video games\n\nAs I child I loved playing video games, but upon growing up I decided to stop. I realized that they were too addictive for me, and for the kind of person I am…",
-          "link": "https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed",
-          "publishedOn": "2026-10-17T00:00:00.000Z",
-          "wordCount": null,
-          "title": "On Giving Up",
-          "imageUrl": null
         }
       ]
     },
@@ -559,12 +549,42 @@
       "siteUrl": "https://lemire.me/blog",
       "articles": [
         {
+          "id": "http://lemire.me/blog/?p=23688",
+          "author": "Daniel Lemire",
+          "description": "Email attachments are base64. So are cryptographic PEM certificates. In both cases the text is broken into lines, 76 characters for email and 64 for PEM. Skipping line endings sounds trivial. Yet many fast decoders only work on uninterrupted base64. As soon as they meet a line break, they fall back to a slow path. … Continue reading Decoding base64 email attachments: a speed ranking of programming languages",
+          "link": "https://lemire.me/blog/2026/11/20/decoding-base64-email-attachments/",
+          "publishedOn": "2026-11-20T12:37:52.000Z",
+          "wordCount": 3036,
+          "title": "Decoding base64 email attachments: a speed ranking of programming languages",
+          "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/mimespeed-cover-1024x576.jpg"
+        },
+        {
+          "id": "http://lemire.me/blog/?p=23680",
+          "author": "Daniel Lemire",
+          "description": "Let us start with an example that triggers the issue. byte[] src = (\"A\".repeat(128) + \"=\").getBytes(StandardCharsets.US_ASCII); Base64.getDecoder().decode(src); One hundred and twenty-eight letters A and one =. The string is not valid base64, and a correct decoder rejects it. OpenJDK writes past the end of the array anyway. The bug is CVE-2026-114938. It has been in … Continue reading Java4Shell: when base64 decoding leads to remote code execution?",
+          "link": "https://lemire.me/blog/2026/11/18/java4shell-when-base64-decoding-leads-to-remote-code-execution/",
+          "publishedOn": "2026-11-18T19:43:03.000Z",
+          "wordCount": 3284,
+          "title": "Java4Shell: when base64 decoding leads to remote code execution?",
+          "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/java4shell-cover-1024x576.jpg"
+        },
+        {
+          "id": "http://lemire.me/blog/?p=23152",
+          "author": "Daniel Lemire",
+          "description": "The most interesting change AI brings to software work is not faster coding. It is the expansion of context or range… what I call radius. For decades the job was defined by the limits of what one person could hold in their head. You tended to specialize. You got good at one or two systems, … Continue reading Cognitive radius",
+          "link": "https://lemire.me/blog/2026/11/16/cognitive-radius/",
+          "publishedOn": "2026-11-16T16:51:07.000Z",
+          "wordCount": 3165,
+          "title": "Cognitive radius",
+          "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/cognitive-radius-feature-1024x687.jpg"
+        },
+        {
           "id": "http://lemire.me/blog/?p=23149",
           "author": "Daniel Lemire",
           "description": "Many systems log their data as JSON, one record per line (NDJSON). GitHub, for example, publishes every public event on its site that way through GH Archive: about a gigabyte per hour. Suppose you want to know which repositories received the most stars over eight hours. That is 7.6 GB of JSON, 2.2 million events. … Continue reading Reading JSON at 277 GB/s in Python",
           "link": "https://lemire.me/blog/2026/11/14/reading-json-at-277-gb-s-in-python/",
           "publishedOn": "2026-11-14T14:53:50.000Z",
-          "wordCount": 3796,
+          "wordCount": 3063,
           "title": "Reading JSON at 277 GB/s in Python",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/superfastjson-feature-1024x687.jpg"
         },
@@ -574,7 +594,7 @@
           "description": "Our fast_float library parses numbers such as -731.51 into binary floating-point values. It is part of GCC’s C++ standard library, among others. It is fast: often a few nanoseconds per number. Parsing a number means making decisions. Is there a sign? How many digits are there? Where is the decimal point? Is the processor rounding … Continue reading Telling your number parser what to expect",
           "link": "https://lemire.me/blog/2026/11/10/telling-your-number-parser-what-to-expect/",
           "publishedOn": "2026-11-10T12:44:09.000Z",
-          "wordCount": 4434,
+          "wordCount": 3665,
           "title": "Telling your number parser what to expect",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/tunefastfloat-feature-1024x687.jpg"
         },
@@ -584,17 +604,17 @@
           "description": "A store does not go straight into the cache. Waiting for that write would stall the processor. It sits in a store buffer, and a later load can take its bytes from that buffer. That is store forwarding. Forwarding works when the load is the same size as the store, or smaller and completely inside … Continue reading A performance trap: when store forwarding fails",
           "link": "https://lemire.me/blog/2026/11/05/a-performance-trap-when-store-forwarding-fails/",
           "publishedOn": "2026-11-05T13:06:20.000Z",
-          "wordCount": 4134,
+          "wordCount": 3365,
           "title": "A performance trap: when store forwarding fails",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/storeforwarding-feature-1024x687.jpg"
         },
         {
           "id": "http://lemire.me/blog/?p=23113",
           "author": "Daniel Lemire",
-          "description": "Many people still picture innovation as a line. The professor thinks and publishes. The engineer reads the paper and designs a product. The customer consumes it. It rarely works that way. The industrial revolution was not set off by professors writing papers. It was driven by demand for cheap and better clothing for the masses. … Continue reading Open source as a research method",
+          "description": "Many people still picture innovation as a line. The professor thinks and publishes. The engineer reads the paper and designs a product. The customer consumes it. It rarely works that way. The industrial revolution was not set off by professors writing papers. It was driven by demand for cheaper and better clothing for the masses. … Continue reading Open source as a research method",
           "link": "https://lemire.me/blog/2026/11/04/open-source-as-a-research-method/",
           "publishedOn": "2026-11-04T12:48:24.000Z",
-          "wordCount": 4234,
+          "wordCount": 3603,
           "title": "Open source as a research method",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/seriq-cover-1024x687.jpg"
         },
@@ -604,7 +624,7 @@
           "description": "You can write an empty default constructor as span() = default or as span() {}. It can have remarkable effects on performance. struct span { const char *p; int len; const char *end; span() = default; // or span() {} span(const char *s, int n) : p(s), len(n), end(s + n) {} }; The constructor … Continue reading In C++, = default and {} are not the same constructor",
           "link": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
           "publishedOn": "2026-11-02T12:48:59.000Z",
-          "wordCount": 3822,
+          "wordCount": 3053,
           "title": "In C++, = default and {} are not the same constructor",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/11/cppinit-cover-1024x687.jpg"
         },
@@ -614,7 +634,7 @@
           "description": "Dividing integers is slow on our processors. A 32-bit division costs: processor latency throughput Emerald Rapids about 12 cycles one every 6 cycles Zen 4 9 to 12 cycles one every 6 cycles Zen 5 10 to 13 cycles one every 6 cycles Arrow Lake performance core 12 cycles one every 6 cycles Apple M4 … Continue reading Beating the compiler at signed 32-bit division",
           "link": "https://lemire.me/blog/2026/10/31/beating-the-compiler-at-signed-32-bit-division/",
           "publishedOn": "2026-10-31T13:05:35.000Z",
-          "wordCount": 5563,
+          "wordCount": 4794,
           "title": "Beating the compiler at signed 32-bit division",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/10/feature-1024x687.jpg"
         },
@@ -624,19 +644,9 @@
           "description": "A lot of software spends its time mapping strings to values. A web server must identify the HTTP method (GET, POST, …). It must recognize header names. A URL parser must recognize the protocol (http, https, ftp, …). A compiler must recognize keywords. In C++, the default approach is to put the strings in a … Continue reading Billion-query-per-second lookup tables in C++",
           "link": "https://lemire.me/blog/2026/10/26/billion-query-per-second-lookup-tables-in-c/",
           "publishedOn": "2026-10-26T18:23:08.000Z",
-          "wordCount": 5903,
+          "wordCount": 5134,
           "title": "Billion-query-per-second lookup tables in C++",
           "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/10/perfect-hash-cover-1024x687.jpg"
-        },
-        {
-          "id": "http://lemire.me/blog/?p=23075",
-          "author": "Daniel Lemire",
-          "description": "We sometimes need to convert binary data to text. For example, your emails must be stored as text files. Naïvely, you could just use a string of 0 and 1, but it would mean using one character per bit. We can do better by using 64 ASCII characters: all letters, all numbers, plus a few … Continue reading Decoding base64 in Python at 10 gigabytes per second",
-          "link": "https://lemire.me/blog/2026/10/17/decoding-base64-in-python-at-10-gigabytes-per-second/",
-          "publishedOn": "2026-10-17T04:40:34.000Z",
-          "wordCount": 3887,
-          "title": "Decoding base64 in Python at 10 gigabytes per second",
-          "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/10/pybase64-cover-1024x572.jpg"
         }
       ]
     },
@@ -656,7 +666,18 @@
       "title": "home on CuriousCoding",
       "feedUrl": "https://curiouscoding.nl/index.xml",
       "siteUrl": "https://curiouscoding.nl/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://curiouscoding.nl/slides/lab-updates/",
+          "author": null,
+          "description": "Spring 2026\n \n \n Link to heading\n \n\n\n Bioinformatics software\n \n \n Link to heading\n \n\n\n\n\n\n Bioinformatics theory\n \n \n Link to heading\n \n\n\n\n\n\n Algorithm engineering\n \n \n Link to heading\n \n\n\n\n\n\n Misc\n \n \n Link to heading\n \n\n\n\n\n\n Autumn 2026\n \n \n Link to heading\n \n\n\n Bioinformatics software\n \n \n Link to heading\n \n\n\n\n\n\n Bioinformatics theory\n \n \n Link to heading\n \n\n\n\n\n\n Algorithm engineering\n \n \n Link to heading\n \n\n\n\n\n\n Student projects\n \n \n Link to heading\n \n\n\n\n\n\n Grants and travel\n \n \n Link to heading\n \n\n\n\n\n\n Teaching\n \n \n Link to heading",
+          "link": "https://curiouscoding.nl/slides/lab-updates/",
+          "publishedOn": "2026-11-19T23:00:00.000Z",
+          "wordCount": 93,
+          "title": "Lab updates",
+          "imageUrl": null
+        }
+      ]
     }
   ],
   "cliVersion": "1.15.1"
