@@ -1,10 +1,194 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-29T05:30:42.395Z</id>
+    <id>urn:2026-12-06T05:43:35.483Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T05:30:42.395Z</updated>
+    <updated>2026-12-06T05:43:35.483Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[AI is to academic research what the tractor was to farming]]></title>
+        <id>http://lemire.me/blog/?p=23769</id>
+        <link href="https://lemire.me/blog/2026/12/05/smaller-teams-will-win/"/>
+        <updated>2026-12-05T14:28:51.000Z</updated>
+        <summary type="html"><![CDATA[Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years. They would … Continue reading AI is to academic research what the tractor was to farming]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Research is not being disrupted]]></title>
+        <id>http://lemire.me/blog/?p=23756</id>
+        <link href="https://lemire.me/blog/2026/12/04/research-is-not-being-disrupted/"/>
+        <updated>2026-12-04T17:51:58.000Z</updated>
+        <summary type="html"><![CDATA[Modern universities use words like ‘research’ without really understanding the concept. That’s why they react so poorly to AI breakthroughs. That’s why you have mathematicians protesting in the streets. Let me define what research is. Doing research means being creative, trying new things, figuring out what works, asking new questions, trying to find new answers. … Continue reading Research is not being disrupted]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ash: a leading Physical AI model built for the edge]]></title>
+        <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</id>
+        <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"/>
+        <updated>2026-12-04T15:30:06.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Welcome Qwen 4: Cutting-edge intelligence on-device]]></title>
+        <id>https://huggingface.co/blog/qwen4</id>
+        <link href="https://huggingface.co/blog/qwen4"/>
+        <updated>2026-12-04T00:00:00.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Molmo 3: Bringing 3D understanding and grounding to an open vision-language model]]></title>
+        <id>https://huggingface.co/blog/allenai/molmo3</id>
+        <link href="https://huggingface.co/blog/allenai/molmo3"/>
+        <updated>2026-12-03T15:55:32.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]]></title>
+        <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
+        <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
+        <updated>2026-12-03T05:01:31.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EVA-Bench Goes Multilingual: What English Scores Don't Tell You]]></title>
+        <id>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</id>
+        <link href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"/>
+        <updated>2026-12-02T15:06:47.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Voice Code Bench joins the Open ASR Leaderboard]]></title>
+        <id>https://huggingface.co/blog/voice-code-bench</id>
+        <link href="https://huggingface.co/blog/voice-code-bench"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pandedup: building a k-mer spectrum of HPRCv2]]></title>
+        <id>https://curiouscoding.nl/slides/pandedup/text/</id>
+        <link href="https://curiouscoding.nl/slides/pandedup/text/"/>
+        <updated>2026-12-01T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Table of Contents
+Previously on … Ragnar’s talks:
+Today: multithreading
+What’s in a k-mer spectrum (SPSS)
+Overview
+Overview
+Quick & dirty: deduplicating the parse
+MSS: BiGreedy via \(k\) rounds of 4-way merging
+Matchtigs: multi-source bidirectional BFS
+Overview
+Overview
+Bibliography
+
+
+ Previously on … Ragnar’s talks:
+ 
+ 
+ Link to heading
+ 
+
+Batching, Streaming, Prefetching
+multithreading
+ 
+ 
+ Link to heading
+ 
+
+I have idle CPU cores, not idle walltime]]></summary>
+        <author>
+            <name>home on CuriousCoding</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Harness Engineering Through Configuration: What VAKRA Taught CUGA]]></title>
+        <id>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</id>
+        <link href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"/>
+        <updated>2026-12-01T15:50:26.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[State of Open Source on Hugging Face: Fall 2026]]></title>
+        <id>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</id>
+        <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
+        <updated>2026-11-30T22:15:02.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet]]></title>
+        <id>https://medium.com/p/a13b8b1ae8da</id>
+        <link href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"/>
+        <updated>2026-11-30T17:01:05.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion]]></title>
+        <id>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</id>
+        <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
+        <updated>2026-11-30T15:10:01.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
+        <id>https://huggingface.co/blog/nvidia/autofa</id>
+        <link href="https://huggingface.co/blog/nvidia/autofa"/>
+        <updated>2026-11-30T13:56:10.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Writing a paper is no longer a signal]]></title>
+        <id>http://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</id>
+        <link href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"/>
+        <updated>2026-11-30T12:24:20.000Z</updated>
+        <summary type="html"><![CDATA[What nobody seems to be discussing is how academic publishing is being disrupted. I am an editor of a well-established journal. Here are the numbers of manuscripts I receive weekly. Writing a science paper used to require massive effort. Highly productive professors might produce 5 solid manuscripts a year. Sure, some publish 30 or 50 … Continue reading Writing a paper is no longer a signal]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Edge AI in wonderland]]></title>
+        <id>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</id>
+        <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
+        <updated>2026-11-30T11:16:32.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Evaluating agents entirely on the Hub]]></title>
+        <id>https://huggingface.co/blog/agent-evals-on-the-hub</id>
+        <link href="https://huggingface.co/blog/agent-evals-on-the-hub"/>
+        <updated>2026-11-28T00:00:00.000Z</updated>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Safe, automated bug discovery and fixing with Prospero]]></title>
         <id>https://nullprogram.com/blog/2026/11/27/</id>
@@ -65,28 +249,10 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference]]></title>
-        <id>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</id>
-        <link href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"/>
-        <updated>2026-11-26T05:05:36.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems]]></title>
         <id>https://huggingface.co/blog/training-swarms</id>
         <link href="https://huggingface.co/blog/training-swarms"/>
         <updated>2026-11-26T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Where scientists draw the line on AI agents]]></title>
-        <id>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</id>
-        <link href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"/>
-        <updated>2026-11-25T18:52:55.000Z</updated>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -99,15 +265,6 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <summary type="html"><![CDATA[If you work with JSON on the command line, you probably use jq. You give it a filter, a small program in its own language, and it runs that filter on each JSON document. I generated a file of 1 GB with one tweet per line. That format is called NDJSON, and it is a … Continue reading Command-line JSON filtering at 20 GB/s]]></summary>
         <author>
             <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An Indic Voice Agent with CUGA]]></title>
-        <id>https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</id>
-        <link href="https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"/>
-        <updated>2026-11-25T10:22:09.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
         </author>
     </entry>
     <entry>
@@ -188,10 +345,15 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
     </entry>
     <entry>
         <title type="html"><![CDATA[Lab updates]]></title>
-        <id>https://curiouscoding.nl/slides/lab-updates/</id>
-        <link href="https://curiouscoding.nl/slides/lab-updates/"/>
+        <id>https://curiouscoding.nl/slides/lab-updates/text/</id>
+        <link href="https://curiouscoding.nl/slides/lab-updates/text/"/>
         <updated>2026-11-19T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Spring 2026
+        <summary type="html"><![CDATA[Table of Contents
+Spring 2026
+Autumn 2026
+
+
+ Spring 2026
  
  
  Link to heading
@@ -519,210 +681,6 @@ Alternatively, you can download Nim 2.4.…]]></summary>
         <summary type="html"><![CDATA[<p>Last year I posted the list of <a href="https://abhinavsarkar.net/notes/2025-default-apps/">my default apps</a>. It’s time to update it for 2026! New apps are bolded and app I don’t use anymore are struck out.</p>]]></summary>
         <author>
             <name>Notes on abhinavsarkar.net</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Egyptian and Nigerian English join the Open ASR Leaderboard]]></title>
-        <id>https://huggingface.co/blog/open-asr-leaderboard-liva</id>
-        <link href="https://huggingface.co/blog/open-asr-leaderboard-liva"/>
-        <updated>2026-11-06T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A performance trap: when store forwarding fails]]></title>
-        <id>http://lemire.me/blog/?p=23118</id>
-        <link href="https://lemire.me/blog/2026/11/05/a-performance-trap-when-store-forwarding-fails/"/>
-        <updated>2026-11-05T13:06:20.000Z</updated>
-        <summary type="html"><![CDATA[A store does not go straight into the cache. Waiting for that write would stall the processor. It sits in a store buffer, and a later load can take its bytes from that buffer. That is store forwarding. Forwarding works when the load is the same size as the store, or smaller and completely inside … Continue reading A performance trap: when store forwarding fails]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We can do better than line-buffered output]]></title>
-        <id>https://nullprogram.com/blog/2026/11/05/</id>
-        <link href="https://nullprogram.com/blog/2026/11/05/"/>
-        <updated>2026-11-05T00:25:25.000Z</updated>
-        <summary type="html"><![CDATA[Buffered output typically comes in two flavors: fully buffered
-and line buffered. If output goes to a terminal then the implementation
-automatically selects line buffering, flushing its buffer when a line is
-completed so that it reaches the user immediately. Otherwise it fully
-buffers, holding output until the buffer is full or an explicit flush
-event at some arbitrary point in the future. Line buffering is a common
-bottleneck in non-interactive terminal applications such that it’s worth
-redirecting output to a file or pipe in order to avoid it. It doesn’t
-have to be this way. We can have our cake and eat it, too: promptly
-delivering lines to a terminal at fully-buffered speeds.
-For example, Info-ZIP unzip prints file names as it extract them from an
-archive. This printout dominates extrac…]]></summary>
-        <author>
-            <name>null program</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.]]></title>
-        <id>https://huggingface.co/blog/phonon-tts</id>
-        <link href="https://huggingface.co/blog/phonon-tts"/>
-        <updated>2026-11-05T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dharma Field Extractor: Any Document In, Structured Fields in JSON Out]]></title>
-        <id>https://huggingface.co/blog/Dharma-AI/dharma-field-extractor</id>
-        <link href="https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"/>
-        <updated>2026-11-04T17:50:10.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Open source as a research method]]></title>
-        <id>http://lemire.me/blog/?p=23113</id>
-        <link href="https://lemire.me/blog/2026/11/04/open-source-as-a-research-method/"/>
-        <updated>2026-11-04T12:48:24.000Z</updated>
-        <summary type="html"><![CDATA[Many people still picture innovation as a line. The professor thinks and publishes. The engineer reads the paper and designs a product. The customer consumes it. It rarely works that way. The industrial revolution was not set off by professors writing papers. It was driven by demand for cheaper and better clothing for the masses. … Continue reading Open source as a research method]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Palette: teaching a small model to build decks in your design language]]></title>
-        <id>https://huggingface.co/blog/ibm-research/palette-deck-building</id>
-        <link href="https://huggingface.co/blog/ibm-research/palette-deck-building"/>
-        <updated>2026-11-03T16:35:36.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CWE-bench v2: More coverage, quality, and transparency]]></title>
-        <id>https://huggingface.co/blog/cwe-bench</id>
-        <link href="https://huggingface.co/blog/cwe-bench"/>
-        <updated>2026-11-03T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Transformers Model Integration Contracts]]></title>
-        <id>https://huggingface.co/blog/transformers-mic</id>
-        <link href="https://huggingface.co/blog/transformers-mic"/>
-        <updated>2026-11-03T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In C++, = default and {} are not the same constructor]]></title>
-        <id>http://lemire.me/blog/?p=23107</id>
-        <link href="https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/"/>
-        <updated>2026-11-02T12:48:59.000Z</updated>
-        <summary type="html"><![CDATA[You can write an empty default constructor as span() = default or as span() {}. It can have remarkable effects on performance. struct span { const char *p; int len; const char *end; span() = default; // or span() {} span(const char *s, int n) : p(s), len(n), end(s + n) {} }; The constructor … Continue reading In C++, = default and {} are not the same constructor]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bengaluru Book Giveaway]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed"/>
-        <updated>2026-11-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[I’m giving away these (physical) books in readable conditions in Bengaluru, India. Please contact me if you want any of them, and can meet me or get them picked up. Struck out ones are already given away.
-Fiction§
-Half of a Yellow Sun — Chimamanda Ngozi Adichie
-Dance Dance Dance — Haruki Murakami
-There’s Gunpowder in the Air — Manoranjan Byapari
-Fragile Things — Neil Gaiman
-Trigger Warning — Neil Gaiman
-Black Man — Richard Morgan
-Market Forces — Richard Morgan
-Less — Andrew Sean Greer
-River of Smoke — Amitav Ghosh
-Sea of Poppies — Amitav Ghosh
-The Calcutta Chromosome — Amitav Ghosh
-Contact — Carl Sagan
-Black Hills — Dan Simmons
-Olympos — Dan Simmons
-Eleanor & Park — Rainbow Rowell
-The Guide — R. K. Narayan
-The Invisible Life of Addie LaRue — V. E. Schwab
-नमक का दरोगा — मुंशी प्रेमचंद
-सर्वश्रेष्ठ कहानिया — मुंशी प्रेमचंद
-Nonfiction§
-Twitterature — Alexander Aciman and Emmett Rensin
-The Goal — Eliyahu M. Goldratt
-Bob Marley: Easy Skanking — Garry Steckles
-Marketing Management — Philip Kotler and Kevin Lane Keller
-Marketing Management: Indian Cases — Philip Kotler, Kevin Lane Keller, and Mithileshwar Jha
-Services Marketing — Valarie A. Zeithaml, Mary Jo Bitner, Dwayne D. Gremler, and Ajay Pandit
-The Fabric of the Cosmos — Brian Greene
-Glimpses of World History — Jawaharlal Nehru
-The Tipping Point — Malcolm Gladwell
-India After Gandhi — Ramachandra Guha
-Surely You’re Joking, Mr. Feynman! — Richard P. Feynman
-The Pleasure of Finding Things Out — Richard P. Feynman
-The Dilbert Principle — Scott Adams
-The Second Sex — Simone de Beauvoir
-Machine Learning — Tom M. Mitchell
-
-Thanks for reading this post via feed. Feeds are great, and you're great for using them. ♥
-This post was originally published on abhinavsarkar.net.
-Like, repost, or comment on:
-
-
-
-
-My website
-
-Read more of my posts and notes.]]></summary>
-        <author>
-            <name>Notes on abhinavsarkar.net</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beating the compiler at signed 32-bit division]]></title>
-        <id>http://lemire.me/blog/?p=23088</id>
-        <link href="https://lemire.me/blog/2026/10/31/beating-the-compiler-at-signed-32-bit-division/"/>
-        <updated>2026-10-31T13:05:35.000Z</updated>
-        <summary type="html"><![CDATA[Dividing integers is slow on our processors. A 32-bit division costs: processor latency throughput Emerald Rapids about 12 cycles one every 6 cycles Zen 4 9 to 12 cycles one every 6 cycles Zen 5 10 to 13 cycles one every 6 cycles Arrow Lake performance core 12 cycles one every 6 cycles Apple M4 … Continue reading Beating the compiler at signed 32-bit division]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prospero: a new coding harness for a more civilized age]]></title>
-        <id>https://nullprogram.com/blog/2026/10/31/</id>
-        <link href="https://nullprogram.com/blog/2026/10/31/"/>
-        <updated>2026-10-31T03:38:07.000Z</updated>
-        <summary type="html"><![CDATA[I’ve been fascinated with local LLMs for a couple of years now.
-The better open weight models, including some that inference on regular,
-higher-end consumer hardware at tolerable speeds, are now reliable enough
-to handle simpler programming tasks. This requires a coding harness, but
-so far this year I’ve been disappointed by all the harness offerings. For
-inexplicable reasons most are built with web stacks, and consume enormous
-amounts of memory. At its core a coding harness is essentially curl glued
-to popen(). This should not require gigabytes of RAM. So I built my own:
-Prospero. It’s written in my C++ style with a snappy Dear
-ImGui docking interface. It uses around two orders of magnitude
-fewer resources than other harnesses without sacrificing features.
-
-Dark mode aficionados are cover…]]></summary>
-        <author>
-            <name>null program</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An LC-3 Disassembler in Haskell]]></title>
-        <id>https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed"/>
-        <updated>2026-10-31T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>LC-3 assembly is an educational programming language. It is simple enough that complex programs can be written directly in it without needing a compiler, and thus it is often used in teaching assembly. An <a href="https://en.wikipedia.org/wiki/Little_Computer_3" target="_blank" rel="noopener">LC-3</a> textual assembly program is compiled to a binary object file by an assembler, and then executed by a <a href="https://en.wikipedia.org/wiki/Virtual_machine#Process_virtual_machines" target="_blank" rel="noopener">virtual machine</a>. Writing a virtual machine for LC-3 is a fun little exercise. However, in this post, we implement a disassembler for compiled LC-3 binaries back to textual assembly programs.</p>]]></summary>
-        <author>
-            <name>Programming Posts &amp; Notes on abhinavsarkar.net</name>
         </author>
     </entry>
 </feed>
