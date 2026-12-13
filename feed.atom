@@ -1,10 +1,275 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T05:43:35.483Z</id>
+    <id>urn:2026-12-13T11:34:57.763Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T05:43:35.483Z</updated>
+    <updated>2026-12-13T11:34:57.763Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Inference in Netflix’s Model Serving: From Classical ML to LLMs]]></title>
+        <id>https://medium.com/p/28ba6b9b08f1</id>
+        <link href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-11T17:01:03.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?]]></title>
+        <id>https://huggingface.co/blog/training-swarms-part-2</id>
+        <link href="https://huggingface.co/blog/training-swarms-part-2"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets]]></title>
+        <id>https://huggingface.co/blog/hf-s3ream</id>
+        <link href="https://huggingface.co/blog/hf-s3ream"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fastmod and Fastrange]]></title>
+        <id>https://curiouscoding.nl/posts/fastmod/</id>
+        <link href="https://curiouscoding.nl/posts/fastmod/"/>
+        <updated>2026-12-10T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Table of Contents
+1 Widening multiplications
+2 Fastrange
+3 Fastmod
+
+3.1 Defining mod
+3.2 A Real approach
+3.3 Rounding
+3.4 32-bit variant
+3.5 64-bit implementation
+3.6 A faster off-by-one 64-bit variant
+3.7 Bit mixing
+4 Appendix: Hashing using folded multiplication
+This post explains and proves the fastmod trick of Lemire, Kaser, and Kurz (2019), as also explained in
+Daniel Lemire’s blogpost.
+If you’re here just for the result:
+\begin{equation*}
+\newcommand{\low}{\mathsf{low}}
+\newcommand{\high}{\mathsf{high}}
+x\bmod S
+= \left\lfloor \frac{S\cdot \left(C\cdot x\bmod 2^k\right)}{2^k}\right\rfloor
+= \high_k(S\cdot \low_k(C\cdot x))
+\end{equation*}]]></summary>
+        <author>
+            <name>home on CuriousCoding</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Open Data Behind Nemotron Models]]></title>
+        <id>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</id>
+        <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
+        <updated>2026-12-10T19:15:09.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
+        <id>https://huggingface.co/blog/allenai/google-cloud-neurips</id>
+        <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
+        <updated>2026-12-10T15:05:52.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Ai2 on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU]]></title>
+        <id>https://huggingface.co/blog/qvac/transcribepsy2</id>
+        <link href="https://huggingface.co/blog/qvac/transcribepsy2"/>
+        <updated>2026-12-10T09:18:08.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by QVAC on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Phonon TTS now speaks 15 languages]]></title>
+        <id>https://huggingface.co/blog/phonon-15-languages</id>
+        <link href="https://huggingface.co/blog/phonon-15-languages"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Accelerating Color’s beta development with open models]]></title>
+        <id>https://huggingface.co/blog/color-speech</id>
+        <link href="https://huggingface.co/blog/color-speech"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations]]></title>
+        <id>https://huggingface.co/blog/evaleval-eu-ai-office</id>
+        <link href="https://huggingface.co/blog/evaleval-eu-ai-office"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Coffee Journey]]></title>
+        <id>https://abhinavsarkar.net/notes/2026-coffee/?mtm_campaign=feed</id>
+        <link href="https://abhinavsarkar.net/notes/2026-coffee/?mtm_campaign=feed"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An empty coffee cup
+
+I grew up in North India where coffee is not a popular drink. North Indians generally prefer tea, probably because most of the coffee in India grows in the southern states. When I was a child, having coffee in my home was reserved for special occasions. Bitter cold winter mornings were some of those times. When the temperature dropped below 10°C and the fog made it impossible to go out in the mornings, we’d huddle around a makeshift fireplace in our home, and sip cups of warm instant coffee that my mother would make. The only other occasions I saw coffee being served was weddings. In both of the cases, a lot of sugar was added so the taste of coffee was never very clear to me. So you can imagine, I was not much of a fan of coffee as a child.
+Then I grew up, left home, …]]></summary>
+        <author>
+            <name>Notes on abhinavsarkar.net</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]></title>
+        <id>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</id>
+        <link href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"/>
+        <updated>2026-12-09T19:14:53.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Dharma-AI on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agents That Wake Up: How CUGA Listens, Acts and Reports Back]]></title>
+        <id>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</id>
+        <link href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"/>
+        <updated>2026-12-09T17:04:49.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by IBM Research on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The x86-64 levels do not match the hardware]]></title>
+        <id>http://lemire.me/blog/?p=23780</id>
+        <link href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"/>
+        <updated>2026-12-09T12:58:29.000Z</updated>
+        <summary type="html"><![CDATA[When you compile code for x86-64 processors, you must decide which instructions the compiler may use. If you target the oldest x86-64 processors, your binary runs everywhere, but it cannot use most of what recent processors offer. If you target a recent processor, your binary may crash on an older machine. In 2020, AMD, Intel, … Continue reading The x86-64 levels do not match the hardware]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can Your Agent's Memory Find the Answer? Introducing recall-eval]]></title>
+        <id>https://huggingface.co/blog/recall-eval</id>
+        <link href="https://huggingface.co/blog/recall-eval"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Same instructions, different speed: code placement]]></title>
+        <id>http://lemire.me/blog/?p=23776</id>
+        <link href="https://lemire.me/blog/2026/12/08/same-instructions-different-speed-code-placement/"/>
+        <updated>2026-12-08T13:47:44.000Z</updated>
+        <summary type="html"><![CDATA[It can happen that by making trivial changes to your code, you change drastically the performance. Each function may still be compiled to the same machine instructions, but they are laid out differently. That’s often called code placement. Code placement can impact your performance in different ways. Branch predictors. To run quickly, our processors try … Continue reading Same instructions, different speed: code placement]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum SSH on the Hub]]></title>
+        <id>https://huggingface.co/blog/ssh-post-quantum</id>
+        <link href="https://huggingface.co/blog/ssh-post-quantum"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[To Catch an Uplift: Measuring the Impact of Ads on Netflix]]></title>
+        <id>https://medium.com/p/b5f3e838b56d</id>
+        <link href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-07T17:01:02.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Harness Adapters for All, Now!]]></title>
+        <id>https://huggingface.co/blog/harness-adapters-for-all</id>
+        <link href="https://huggingface.co/blog/harness-adapters-for-all"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Thoughts on Reviews and Rebuttals]]></title>
+        <id>https://curiouscoding.nl/posts/reviewing/</id>
+        <link href="https://curiouscoding.nl/posts/reviewing/"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Table of Contents
+Reviewing
+
+Notes on first reading
+Major comments
+About LLMs
+Rebuttals
+Round 2 reviews
+Following up on how to write a paper, here are also some thoughts on reviewing.
+As far as I’m aware, most journals don’t really have a guideline for how to
+write a review, and so most reviewers learn it “on the job”:
+reviewers can see what the other reviewers wrote.
+This can be used to learn from the style of other reviews and to calibrate one’s opinion against other’s.]]></summary>
+        <author>
+            <name>home on CuriousCoding</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Thoughts on Paper Writing]]></title>
+        <id>https://curiouscoding.nl/posts/paper-writing/</id>
+        <link href="https://curiouscoding.nl/posts/paper-writing/"/>
+        <updated>2026-12-05T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Table of Contents
+Papers should teach
+The writing process
+Writing style
+
+On LLMs
+Paper contents
+
+Abstract
+Introduction
+Methods
+Figures
+Plots
+Submission process
+
+Journal submissions
+Preprints
+Extended versions
+This is a growing list of my thoughts on writing papers.
+It’s more of a brain dump than a polished text currently.
+For examples, see e.g. my PtrHash, QuadRank, and QuickHeap papers.]]></summary>
+        <author>
+            <name>home on CuriousCoding</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI is to academic research what the tractor was to farming]]></title>
         <id>http://lemire.me/blog/?p=23769</id>
@@ -39,26 +304,32 @@
         <id>https://huggingface.co/blog/qwen4</id>
         <link href="https://huggingface.co/blog/qwen4"/>
         <updated>2026-12-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Molmo 3: Bringing 3D understanding and grounding to an open vision-language model]]></title>
-        <id>https://huggingface.co/blog/allenai/molmo3</id>
-        <link href="https://huggingface.co/blog/allenai/molmo3"/>
-        <updated>2026-12-03T15:55:32.000Z</updated>
+        <title type="html"><![CDATA[Getting rid of match bonus for local alignment]]></title>
+        <id>https://curiouscoding.nl/posts/match-bonus-revisited/</id>
+        <link href="https://curiouscoding.nl/posts/match-bonus-revisited/"/>
+        <updated>2026-12-03T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Table of Contents
+An asymmetric potential
+A symmetric version
+This follows up on a previous post on transforming alignment scores using
+potential functions, and is based on discussions with Richard Durbin.
+In graphs with negative edge weights but no negative cycles, we can use a
+potential \(\phi\) to get rid of those.
+In particular, if \(\phi(u)\) is a lowerbound on (more negative than) the cheapest
+possible cost of a path from the start to \(u\), then \(d’(u) = d(u) - \phi(u)\) will always be
+positive, and we can replace edge costs via
+\[
+d’(u,v) = d(u,v) + \phi(u) - \phi(v),
+\]
+such that they all become non-negative assuming \(\phi\) is chosen appropriately.]]></summary>
         <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]]></title>
-        <id>https://huggingface.co/blog/qvac/visionpsy2-blog</id>
-        <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
-        <updated>2026-12-03T05:01:31.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
+            <name>home on CuriousCoding</name>
         </author>
     </entry>
     <entry>
@@ -66,6 +337,7 @@
         <id>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</id>
         <link href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"/>
         <updated>2026-12-02T15:06:47.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by ServiceNow-AI on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -75,6 +347,7 @@
         <id>https://huggingface.co/blog/voice-code-bench</id>
         <link href="https://huggingface.co/blog/voice-code-bench"/>
         <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -82,7 +355,7 @@
     <entry>
         <title type="html"><![CDATA[Pandedup: building a k-mer spectrum of HPRCv2]]></title>
         <id>https://curiouscoding.nl/slides/pandedup/text/</id>
-        <link href="https://curiouscoding.nl/slides/pandedup/text/"/>
+        <link href="https://curiouscoding.nl/slides/pandedup/"/>
         <updated>2026-12-01T23:00:00.000Z</updated>
         <summary type="html"><![CDATA[Table of Contents
 Previously on … Ragnar’s talks:
@@ -117,19 +390,11 @@ I have idle CPU cores, not idle walltime]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Harness Engineering Through Configuration: What VAKRA Taught CUGA]]></title>
-        <id>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</id>
-        <link href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"/>
-        <updated>2026-12-01T15:50:26.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[State of Open Source on Hugging Face: Fall 2026]]></title>
         <id>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</id>
         <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
         <updated>2026-11-30T22:15:02.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Hugging Face on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -148,15 +413,7 @@ I have idle CPU cores, not idle walltime]]></summary>
         <id>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</id>
         <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
         <updated>2026-11-30T15:10:01.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
-        <id>https://huggingface.co/blog/nvidia/autofa</id>
-        <link href="https://huggingface.co/blog/nvidia/autofa"/>
-        <updated>2026-11-30T13:56:10.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by IBM Granite on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -185,6 +442,7 @@ I have idle CPU cores, not idle walltime]]></summary>
         <id>https://huggingface.co/blog/agent-evals-on-the-hub</id>
         <link href="https://huggingface.co/blog/agent-evals-on-the-hub"/>
         <updated>2026-11-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -244,6 +502,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</id>
         <link href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"/>
         <updated>2026-11-26T11:37:17.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by ggml-org on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -253,6 +512,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/training-swarms</id>
         <link href="https://huggingface.co/blog/training-swarms"/>
         <updated>2026-11-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -272,6 +532,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</id>
         <link href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"/>
         <updated>2026-11-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -301,6 +562,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/agentic-evals</id>
         <link href="https://huggingface.co/blog/agentic-evals"/>
         <updated>2026-11-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -330,6 +592,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/inkling2mini</id>
         <link href="https://huggingface.co/blog/inkling2mini"/>
         <updated>2026-11-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -339,6 +602,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/harness-adapters-at-scale</id>
         <link href="https://huggingface.co/blog/harness-adapters-at-scale"/>
         <updated>2026-11-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -346,7 +610,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
     <entry>
         <title type="html"><![CDATA[Lab updates]]></title>
         <id>https://curiouscoding.nl/slides/lab-updates/text/</id>
-        <link href="https://curiouscoding.nl/slides/lab-updates/text/"/>
+        <link href="https://curiouscoding.nl/slides/lab-updates/"/>
         <updated>2026-11-19T23:00:00.000Z</updated>
         <summary type="html"><![CDATA[Table of Contents
 Spring 2026
@@ -470,6 +734,7 @@ Autumn 2026
         <id>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</id>
         <link href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"/>
         <updated>2026-11-18T19:54:56.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by RadixArk on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -489,6 +754,7 @@ Autumn 2026
         <id>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</id>
         <link href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"/>
         <updated>2026-11-18T18:53:43.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Dharma-AI on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -498,6 +764,7 @@ Autumn 2026
         <id>https://huggingface.co/blog/moe-expert-streaming</id>
         <link href="https://huggingface.co/blog/moe-expert-streaming"/>
         <updated>2026-11-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -507,6 +774,7 @@ Autumn 2026
         <id>https://huggingface.co/blog/rumble-2-flash</id>
         <link href="https://huggingface.co/blog/rumble-2-flash"/>
         <updated>2026-11-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -535,6 +803,7 @@ Autumn 2026
         <id>https://huggingface.co/blog/openrouter</id>
         <link href="https://huggingface.co/blog/openrouter"/>
         <updated>2026-11-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -547,140 +816,6 @@ Autumn 2026
         <summary type="html"><![CDATA[Many systems log their data as JSON, one record per line (NDJSON). GitHub, for example, publishes every public event on its site that way through GH Archive: about a gigabyte per hour. Suppose you want to know which repositories received the most stars over eight hours. That is 7.6 GB of JSON, 2.2 million events. … Continue reading Reading JSON at 277 GB/s in Python]]></summary>
         <author>
             <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nim version 2.4.2 released]]></title>
-        <id>https://nim-lang.org//blog/2026/11/13/nim-242.html</id>
-        <link href="https://nim-lang.org//blog/2026/11/13/nim-242.html"/>
-        <updated>2026-11-13T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The Nim Team is happy to announce version 2.4.2, the first patch release for our stable release, Nim 2.4.
-It comes two weeks after the 2.4.0 release and it contains 65 commits, bringing bugfixes and improvements.
-If you missed the 2.4.0 release and want to see what’s new in Nim 2.4, check this article.
-Installing Nim 2.4.2
-Check out if the package manager of your OS already ships version 2.4.2 or
-install it as described here.
-If you have installed a previous version of Nim using choosenim,
-getting Nim 2.4.2 is as easy as:
-$ choosenim update self
-$ choosenim update stable
-
-NOTE: Make sure that the version of choosenim you have installed is 0.8.5 or higher, otherwise visit choosenim’s repo and see there how to re-install it first, before updating Nim.
-Alternatively, you can download Nim 2.4.…]]></summary>
-        <author>
-            <name>Nim Programming Language</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B]]></title>
-        <id>https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite</id>
-        <link href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"/>
-        <updated>2026-11-12T19:07:35.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Definitive Fine-Tuning Guide for 3D Generation Models]]></title>
-        <id>https://huggingface.co/blog/3d-lora-finetuning</id>
-        <link href="https://huggingface.co/blog/3d-lora-finetuning"/>
-        <updated>2026-11-12T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model]]></title>
-        <id>https://huggingface.co/blog/qvac/botpsy</id>
-        <link href="https://huggingface.co/blog/qvac/botpsy"/>
-        <updated>2026-11-11T05:01:16.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Token Pooling-Aware Training for Multi-Vector Embedding Models]]></title>
-        <id>https://huggingface.co/blog/token-pooling</id>
-        <link href="https://huggingface.co/blog/token-pooling"/>
-        <updated>2026-11-11T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Sticky Table of Contents Sidebar for Articles]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed"/>
-        <updated>2026-11-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>I have a table of contents (<abbr title="Table of Contents">ToC</abbr>) at the beginning of each of my <a href="https://abhinavsarkar.net/posts/">long blogposts</a>, but till now, the <abbr title="Table of Contents">ToC</abbr> has shown up inline in the posts, and scrolled away as you read it. For better navigation, I recently added a sidebar <abbr title="Table of Contents">ToC</abbr>. It shows up only on large screens; small screens still display the inline <abbr title="Table of Contents">ToC</abbr>. See it in action in <a href="https://abhinavsarkar.net/posts/jj-usage/">one of my posts</a>. I’ve extracted the code as standalone snippets and I present the same in this note.</p>]]></summary>
-        <author>
-            <name>Programming Posts &amp; Notes on abhinavsarkar.net</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Sticky Table of Contents Sidebar for Articles]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed"/>
-        <updated>2026-11-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>I have a table of contents (<abbr title="Table of Contents">ToC</abbr>) at the beginning of each of my <a href="https://abhinavsarkar.net/posts/">long blogposts</a>, but till now, the <abbr title="Table of Contents">ToC</abbr> has shown up inline in the posts, and scrolled away as you read it. For better navigation, I recently added a sidebar <abbr title="Table of Contents">ToC</abbr>. It shows up only on large screens; small screens still display the inline <abbr title="Table of Contents">ToC</abbr>. See it in action in <a href="https://abhinavsarkar.net/posts/jj-usage/">one of my posts</a>. I’ve extracted the code as standalone snippets and I present the same in this note.</p>]]></summary>
-        <author>
-            <name>Notes on abhinavsarkar.net</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Telling your number parser what to expect]]></title>
-        <id>http://lemire.me/blog/?p=23140</id>
-        <link href="https://lemire.me/blog/2026/11/10/telling-your-number-parser-what-to-expect/"/>
-        <updated>2026-11-10T12:44:09.000Z</updated>
-        <summary type="html"><![CDATA[Our fast_float library parses numbers such as -731.51 into binary floating-point values. It is part of GCC’s C++ standard library, among others. It is fast: often a few nanoseconds per number. Parsing a number means making decisions. Is there a sign? How many digits are there? Where is the decimal point? Is the processor rounding … Continue reading Telling your number parser what to expect]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pay for Hugging Face Hub with your Google Cloud Account]]></title>
-        <id>https://huggingface.co/blog/hub-gcp-marketplace</id>
-        <link href="https://huggingface.co/blog/hub-gcp-marketplace"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Decision Models in Hugging Face]]></title>
-        <id>https://huggingface.co/blog/decision</id>
-        <link href="https://huggingface.co/blog/decision"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System]]></title>
-        <id>https://medium.com/p/d7d85859d808</id>
-        <link href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4"/>
-        <updated>2026-11-09T17:01:02.000Z</updated>
-        <author>
-            <name>Netflix Technology Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your Experts Have Partners. There's HOPE for Keeping Them Together]]></title>
-        <id>https://huggingface.co/blog/amazon/higher-order-pruning-experts</id>
-        <link href="https://huggingface.co/blog/amazon/higher-order-pruning-experts"/>
-        <updated>2026-11-09T12:34:29.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apps I Use (2026)]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed"/>
-        <updated>2026-11-08T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>Last year I posted the list of <a href="https://abhinavsarkar.net/notes/2025-default-apps/">my default apps</a>. It’s time to update it for 2026! New apps are bolded and app I don’t use anymore are struck out.</p>]]></summary>
-        <author>
-            <name>Notes on abhinavsarkar.net</name>
         </author>
     </entry>
 </feed>
