@@ -1,10 +1,380 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-13T11:34:57.763Z</id>
+    <id>urn:2026-12-20T03:35:18.869Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-13T11:34:57.763Z</updated>
+    <updated>2026-12-20T03:35:18.869Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Generative Recommendation at Netflix with Semantic IDs]]></title>
+        <id>https://medium.com/p/8626c8d802f4</id>
+        <link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-19T11:16:31.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1 year as an engineer in marketing]]></title>
+        <id>https://samwho.dev/1-year-in-marketing/</id>
+        <link href="https://samwho.dev/1-year-in-marketing/"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post
+  includes custom components
+      that
+      need to be viewed on my website. Sorry, I know it's not ideal.]]></summary>
+        <author>
+            <name>samwho.dev</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 in Photos]]></title>
+        <id>https://abhinavsarkar.net/notes/2026-year-in-photos/?mtm_campaign=feed</id>
+        <link href="https://abhinavsarkar.net/notes/2026-year-in-photos/?mtm_campaign=feed"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This note is my year in the twelve most important or interesting photos I took this year.
+
+I took a train to a vacation after six year
+
+
+
+I got lost in the wintery forests
+
+
+
+I worked in a really shinny office
+
+
+
+I witnessed some gorgeous evenings
+
+
+
+I spent some unfortunate time in a hospital
+
+
+
+I hung out with cool kids
+
+
+
+I went to an aquarium after ages
+
+
+
+I have an amazing wife
+
+
+
+I lived in a city spiraling out in chaos
+
+
+
+I had to keep up the grind
+
+
+
+I went on some quiet runs
+
+
+
+I switched to dairy-free-coffee-free life
+
+
+If you have any questions or comments, please leave a comment below. If you liked this post, please share it. Thanks for reading!
+
+Thanks for reading this post via feed. Feeds are great, and you're great for using them. ♥
+This post was originally published on abhinavsarkar.net.
+Like, repost, or comment on:
+
+
+
+
+My website
+
+Read more of my posts and notes.]]></summary>
+        <author>
+            <name>Notes on abhinavsarkar.net</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Progressive web apps are great for deploying some kinds of software]]></title>
+        <id>https://nullprogram.com/blog/2026/12/18/</id>
+        <link href="https://nullprogram.com/blog/2026/12/18/"/>
+        <updated>2026-12-18T20:36:17.000Z</updated>
+        <summary type="html"><![CDATA[I’ve been excited about WebAssembly (Wasm) ever since getting into it a
+couple years ago. Despite its name, the key is to not think of it
+as a web technology, but as software extension through language-agnostic,
+embedded programming. My favorite techniques of developing without a
+language runtime are more timely than ever, which produce tiny,
+efficient Wasm images.
+That being said, only one of the web apps I’m sharing today was written in
+that style, as agents only got a handle on it this past September.
+Though they all run as native desktop applications, and are simultaneously
+desktop, web, and mobile apps in one build. In other words, progressive
+web apps (PWAs). Here are the ones worth checking out, ascending by
+popularity:
+Solitaire (Sawayama rules)
+Triples (Threes! clone)
+Euchre
+Twent…]]></summary>
+        <author>
+            <name>null program</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[With Zen 6, AMD remains the memory-level parallelism champion]]></title>
+        <id>http://lemire.me/blog/?p=23807</id>
+        <link href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/"/>
+        <updated>2026-12-18T06:06:52.000Z</updated>
+        <summary type="html"><![CDATA[Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens. In July I measured how many cache lines one core can keep in flight. AMD was the king. … Continue reading With Zen 6, AMD remains the memory-level parallelism champion]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters]]></title>
+        <id>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</id>
+        <link href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"/>
+        <updated>2026-12-18T05:00:13.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level]]></title>
+        <id>https://huggingface.co/blog/qwen4-harness-adapters</id>
+        <link href="https://huggingface.co/blog/qwen4-harness-adapters"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding segmentation and text-free pointing to vLLM for Molmo 3]]></title>
+        <id>https://huggingface.co/blog/allenai/molmo3-vllm</id>
+        <link href="https://huggingface.co/blog/allenai/molmo3-vllm"/>
+        <updated>2026-12-17T19:24:18.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Ai2 on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch]]></title>
+        <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
+        <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"/>
+        <updated>2026-12-17T17:52:43.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by IBM Granite on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[At least two in three Quebec theses published in 2026 carry generative-AI vocabulary]]></title>
+        <id>http://lemire.me/blog/?p=23800</id>
+        <link href="https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/"/>
+        <updated>2026-12-17T04:00:40.000Z</updated>
+        <summary type="html"><![CDATA[We examined the vocabulary of 50,122 master’s and doctoral theses published from 2015 to 2026 at six Quebec universities. For each word we take the share of theses that use it at least once. We fit a straight line from 2015–2022 and extend it. The gap between the trend line and 2024–2026 is the surplus … Continue reading At least two in three Quebec theses published in 2026 carry generative-AI vocabulary]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness]]></title>
+        <id>https://huggingface.co/blog/mapping-evaluation-ecosystem</id>
+        <link href="https://huggingface.co/blog/mapping-evaluation-ecosystem"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SmolSwarm: learning to collaborate through self-distillation]]></title>
+        <id>https://huggingface.co/blog/smolswarm</id>
+        <link href="https://huggingface.co/blog/smolswarm"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugging Face Memo Series]]></title>
+        <id>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</id>
+        <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
+        <updated>2026-12-16T12:20:44.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Hugging Face on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[It is easy to make regular expressions blow up in Node.js]]></title>
+        <id>http://lemire.me/blog/?p=23784</id>
+        <link href="https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/"/>
+        <updated>2026-12-16T03:45:11.000Z</updated>
+        <summary type="html"><![CDATA[/^(a+)+$/.test('a'.repeat(30) + 'b');  I timed it on an Apple M4 Max in Node.js 25.9.0 (V8 14.1.146). It takes 4.7 seconds. Let me vary the length. Call the number of a‘s k. /^(a+)+$/.test('a'.repeat(k) + 'b'); I get… k milliseconds 20 4.48 21 9.35 22 18.3 23 36.0 24 71.6 25 145 26 289 27 580 28 … Continue reading It is easy to make regular expressions blow up in Node.js]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Instructions per cycle on AMD Zen 6]]></title>
+        <id>http://lemire.me/blog/?p=23792</id>
+        <link href="https://lemire.me/blog/2026/12/16/instructions-per-cycle-on-amd-zen-6/"/>
+        <updated>2026-12-16T03:39:19.000Z</updated>
+        <summary type="html"><![CDATA[Our processors work in cycles. Instructions are issued and retired each cycle. We have billions of cycles per second. To go faster, our processors execute several instructions at once, even on just a single core. We say that our processors are superscalar. How many depends on the processor and on the software. It used to … Continue reading Instructions per cycle on AMD Zen 6]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[tokenizers v1.0.0: Faster. Correct. Everywhere.]]></title>
+        <id>https://huggingface.co/blog/tokenizers-v1-release</id>
+        <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Isolating, observing and controlling AI agents]]></title>
+        <id>https://medium.com/p/c8f6e4c505e7</id>
+        <link href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-15T18:05:53.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Netflix Sees Inside GenAI Requests]]></title>
+        <id>https://medium.com/p/09a835d6335a</id>
+        <link href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-15T18:05:43.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation]]></title>
+        <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</id>
+        <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"/>
+        <updated>2026-12-15T15:47:52.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Multiverse Computing on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Robust and Domain-Adapted Tabular Foundation Models]]></title>
+        <id>https://huggingface.co/blog/ibm-research/rad-tfm</id>
+        <link href="https://huggingface.co/blog/ibm-research/rad-tfm"/>
+        <updated>2026-12-15T15:13:08.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by IBM Research on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Article: Some Advice on Learning Deep Mathematics]]></title>
+        <id>/2026/12/15/learning-advice.html</id>
+        <link href="https://nicf.net/2026/12/15/learning-advice.html"/>
+        <updated>2026-12-15T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I just posted a new article. I’ve been working as a private tutor for several years now, and I thought that it might be helpful to compile some thoughts about the process of learning deep math outside of a school setting. Unlike the things I’ve posted here before, this piece is completely non-technical.
+As I said in the previous post, I still don’t have any technical articles in the queue at the moment. Partly this is just being busy with other things, but partly it’s to do with the fact that I’m less certain about how or whether the type of technical writing I’ve posted here up until now is still useful to readers in the LLM era that we’re entering. If you’ve enjoyed any of my writing here in the past and there’s something you’d like me to cover, or if you have any ideas connected to this question, please send me an email! I’m always happy to talk.]]></summary>
+        <author>
+            <name>Nicolas James Marks Ford</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Diffusers.js: local image, video and music generation in your browser]]></title>
+        <id>https://huggingface.co/blog/diffusersjs</id>
+        <link href="https://huggingface.co/blog/diffusersjs"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB]]></title>
+        <id>https://huggingface.co/blog/phonon-small</id>
+        <link href="https://huggingface.co/blog/phonon-small"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nim version 2.4.4 released]]></title>
+        <id>https://nim-lang.org//blog/2026/12/14/nim-244.html</id>
+        <link href="https://nim-lang.org//blog/2026/12/14/nim-244.html"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Nim Team is happy to announce version 2.4.4, the second patch release for our stable release, Nim 2.4.
+It comes a month after the 2.4.2 release and it contains 162 commits, bringing bugfixes and improvements.
+If you missed the previous Nim 2.4 release and want to see what’s new in Nim 2.4, check this article.
+Installing Nim 2.4.4
+Check out if the package manager of your OS already ships version 2.4.4 or
+install it as described here.
+If you have installed a previous version of Nim using choosenim,
+getting Nim 2.4.4 is as easy as:
+$ choosenim update self
+$ choosenim update stable
+
+Alternatively, you can download Nim 2.4.4 from
+our nightlies builds.
+Bugfixes
+Fixed “Regression from refc to ORC in case object initialization triggering stack materialization”
+(#26711)
+Fixed “system/inclrtl ha…]]></summary>
+        <author>
+            <name>Nim Programming Language</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nim version 2.2.16 released]]></title>
+        <id>https://nim-lang.org//blog/2026/12/14/nim-2216.html</id>
+        <link href="https://nim-lang.org//blog/2026/12/14/nim-2216.html"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Nim Team is happy to announce version 2.2.16, the eight patch release for our stable release, Nim 2.2.
+It comes seven weeks after the 2.2.14 release and it contains 131 commits, bringing bugfixes and improvements.
+If you’re still on Nim 1.6, take a look at the version 2.0 release article to see all the features you’re missing.
+If you’ve been using Nim 2.0, the version 2.2 release article shows the improvements available in Nim 2.2.
+We would like to encourage you to switch to Nim 2.4, if you haven’t done already.
+Today we have released Nim 2.4.4.
+Installing Nim 2.2.16
+Check out if the package manager of your OS already ships version 2.2.16 or
+install it as described here.
+If you have installed a previous version of Nim using choosenim,
+getting Nim 2.2.16 is as easy as:
+$ choosenim updat…]]></summary>
+        <author>
+            <name>Nim Programming Language</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spam Poetry]]></title>
+        <id>https://abhinavsarkar.net/notes/2026-spam-poetry/?mtm_campaign=feed</id>
+        <link href="https://abhinavsarkar.net/notes/2026-spam-poetry/?mtm_campaign=feed"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I’ve been receiving a new kind of spam mail these days. They are personalized to me and start with mentioning something I put online. Then they quickly pivot to selling me something. They have been highly annoying, so I decided to turn them into Blackout poetry.
+██████████████
+I came across ████████████████████████████████████████████████
+██████████████████████████ a small ██████████ home █████████████████████████████████████.████
+█████ just wondering if ████████████████████████████████████████████████████████████████ Love █████████████████████████████████████████████████████████████████████████████████████████
+██ would be free █████████.
+███████████
+You██████████████████████████ keep█ bookmarks in Wall████ and read██████████████████████████ a█████████ phone████████████████████████████████…]]></summary>
+        <author>
+            <name>Notes on abhinavsarkar.net</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Inference in Netflix’s Model Serving: From Classical ML to LLMs]]></title>
         <id>https://medium.com/p/28ba6b9b08f1</id>
@@ -64,26 +434,6 @@ x\bmod S
 \end{equation*}]]></summary>
         <author>
             <name>home on CuriousCoding</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Open Data Behind Nemotron Models]]></title>
-        <id>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</id>
-        <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
-        <updated>2026-12-10T19:15:09.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Training the next Olmo with Google Cloud TPUs]]></title>
-        <id>https://huggingface.co/blog/allenai/google-cloud-neurips</id>
-        <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
-        <updated>2026-12-10T15:05:52.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Ai2 on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
         </author>
     </entry>
     <entry>
@@ -150,16 +500,6 @@ Then I grew up, left home, …]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Agents That Wake Up: How CUGA Listens, Acts and Reports Back]]></title>
-        <id>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</id>
-        <link href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"/>
-        <updated>2026-12-09T17:04:49.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by IBM Research on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[The x86-64 levels do not match the hardware]]></title>
         <id>http://lemire.me/blog/?p=23780</id>
         <link href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"/>
@@ -184,7 +524,7 @@ Then I grew up, left home, …]]></summary>
         <id>http://lemire.me/blog/?p=23776</id>
         <link href="https://lemire.me/blog/2026/12/08/same-instructions-different-speed-code-placement/"/>
         <updated>2026-12-08T13:47:44.000Z</updated>
-        <summary type="html"><![CDATA[It can happen that by making trivial changes to your code, you change drastically the performance. Each function may still be compiled to the same machine instructions, but they are laid out differently. That’s often called code placement. Code placement can impact your performance in different ways. Branch predictors. To run quickly, our processors try … Continue reading Same instructions, different speed: code placement]]></summary>
+        <summary type="html"><![CDATA[It can happen that by making trivial changes to your code, you drastically change the performance. Each function may still be compiled to the same machine instructions, but they are laid out differently. That’s often called code placement. Code placement can impact your performance in different ways. Branch predictors. To run quickly, our processors try … Continue reading Same instructions, different speed: code placement]]></summary>
         <author>
             <name>Daniel Lemire</name>
         </author>
@@ -288,15 +628,6 @@ For examples, see e.g. my PtrHash, QuadRank, and QuickHeap papers.]]></summary>
         <summary type="html"><![CDATA[Modern universities use words like ‘research’ without really understanding the concept. That’s why they react so poorly to AI breakthroughs. That’s why you have mathematicians protesting in the streets. Let me define what research is. Doing research means being creative, trying new things, figuring out what works, asking new questions, trying to find new answers. … Continue reading Research is not being disrupted]]></summary>
         <author>
             <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ash: a leading Physical AI model built for the edge]]></title>
-        <id>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</id>
-        <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"/>
-        <updated>2026-12-04T15:30:06.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
         </author>
     </entry>
     <entry>
@@ -433,6 +764,7 @@ I have idle CPU cores, not idle walltime]]></summary>
         <id>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</id>
         <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
         <updated>2026-11-30T11:16:32.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Arm on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -473,6 +805,7 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <id>https://huggingface.co/blog/video-trainium3</id>
         <link href="https://huggingface.co/blog/video-trainium3"/>
         <updated>2026-11-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
@@ -575,247 +908,6 @@ target into undefined behavior, which may summon nasal demo…]]></summary>
         <summary type="html"><![CDATA[<p>Answering the brilliant but daunting <a href="https://tanvibhakta.in/blog/where-you-at/" target="_blank" rel="noopener" title="Where you at?">questionnaire</a> created by <a href="https://tanvibhakta.in" target="_blank" rel="noopener">Tanvi</a> about the city I live in: <a href="https://en.wikipedia.org/wiki/Bengaluru" target="_blank" rel="noopener">Bengaluru</a>.</p>]]></summary>
         <author>
             <name>Notes on abhinavsarkar.net</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Decoding base64 email attachments: a speed ranking of programming languages]]></title>
-        <id>http://lemire.me/blog/?p=23688</id>
-        <link href="https://lemire.me/blog/2026/11/20/decoding-base64-email-attachments/"/>
-        <updated>2026-11-20T12:37:52.000Z</updated>
-        <summary type="html"><![CDATA[Email attachments are base64. So are cryptographic PEM certificates. In both cases the text is broken into lines, 76 characters for email and 64 for PEM. Skipping line endings sounds trivial. Yet many fast decoders only work on uninterrupted base64. As soon as they meet a line break, they fall back to a slow path. … Continue reading Decoding base64 email attachments: a speed ranking of programming languages]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup]]></title>
-        <id>https://huggingface.co/blog/inkling2mini</id>
-        <link href="https://huggingface.co/blog/inkling2mini"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost]]></title>
-        <id>https://huggingface.co/blog/harness-adapters-at-scale</id>
-        <link href="https://huggingface.co/blog/harness-adapters-at-scale"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lab updates]]></title>
-        <id>https://curiouscoding.nl/slides/lab-updates/text/</id>
-        <link href="https://curiouscoding.nl/slides/lab-updates/"/>
-        <updated>2026-11-19T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Table of Contents
-Spring 2026
-Autumn 2026
-
-
- Spring 2026
- 
- 
- Link to heading
- 
-
-
- Bioinformatics software
- 
- 
- Link to heading
- 
-
-
-
-
-
- Bioinformatics theory
- 
- 
- Link to heading
- 
-
-
-
-
-
- Algorithm engineering
- 
- 
- Link to heading
- 
-
-
-
-
-
- Misc
- 
- 
- Link to heading
- 
-
-
-
-
-
- Autumn 2026
- 
- 
- Link to heading
- 
-
-
- Bioinformatics software
- 
- 
- Link to heading
- 
-
-
-
-
-
- Bioinformatics theory
- 
- 
- Link to heading
- 
-
-
-
-
-
- Algorithm engineering
- 
- 
- Link to heading
- 
-
-
-
-
-
- Student projects
- 
- 
- Link to heading
- 
-
-
-
-
-
- Grants and travel
- 
- 
- Link to heading
- 
-
-
-
-
-
- Teaching
- 
- 
- Link to heading]]></summary>
-        <author>
-            <name>home on CuriousCoding</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency]]></title>
-        <id>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</id>
-        <link href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"/>
-        <updated>2026-11-18T19:54:56.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by RadixArk on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Java4Shell: when base64 decoding leads to remote code execution?]]></title>
-        <id>http://lemire.me/blog/?p=23680</id>
-        <link href="https://lemire.me/blog/2026/11/18/java4shell-when-base64-decoding-leads-to-remote-code-execution/"/>
-        <updated>2026-11-18T19:43:03.000Z</updated>
-        <summary type="html"><![CDATA[Let us start with an example that triggers the issue. byte[] src = ("A".repeat(128) + "=").getBytes(StandardCharsets.US_ASCII); Base64.getDecoder().decode(src); One hundred and twenty-eight letters A and one =. The string is not valid base64, and a correct decoder rejects it. OpenJDK writes past the end of the array anyway. The bug is CVE-2026-114938. It has been in … Continue reading Java4Shell: when base64 decoding leads to remote code execution?]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why your fine-tuning job takes longer than the FLOPs say]]></title>
-        <id>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</id>
-        <link href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"/>
-        <updated>2026-11-18T18:53:43.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Dharma-AI on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers]]></title>
-        <id>https://huggingface.co/blog/moe-expert-streaming</id>
-        <link href="https://huggingface.co/blog/moe-expert-streaming"/>
-        <updated>2026-11-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rumble-2-Flash: an open 0.5B speech model for 40+ languages]]></title>
-        <id>https://huggingface.co/blog/rumble-2-flash</id>
-        <link href="https://huggingface.co/blog/rumble-2-flash"/>
-        <updated>2026-11-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Engineering AI Discover]]></title>
-        <id>https://medium.com/p/e244944cdc38</id>
-        <link href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4"/>
-        <updated>2026-11-17T17:01:02.000Z</updated>
-        <author>
-            <name>Netflix Technology Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cognitive radius]]></title>
-        <id>http://lemire.me/blog/?p=23152</id>
-        <link href="https://lemire.me/blog/2026/11/16/cognitive-radius/"/>
-        <updated>2026-11-16T16:51:07.000Z</updated>
-        <summary type="html"><![CDATA[The most interesting change AI brings to software work is not faster coding. It is the expansion of context or range… what I call radius. For decades the job was defined by the limits of what one person could hold in their head. You tended to specialize. You got good at one or two systems, … Continue reading Cognitive radius]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hugging Face and OpenRouter join forces to make open-weight models easy to run]]></title>
-        <id>https://huggingface.co/blog/openrouter</id>
-        <link href="https://huggingface.co/blog/openrouter"/>
-        <updated>2026-11-16T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reading JSON at 277 GB/s in Python]]></title>
-        <id>http://lemire.me/blog/?p=23149</id>
-        <link href="https://lemire.me/blog/2026/11/14/reading-json-at-277-gb-s-in-python/"/>
-        <updated>2026-11-14T14:53:50.000Z</updated>
-        <summary type="html"><![CDATA[Many systems log their data as JSON, one record per line (NDJSON). GitHub, for example, publishes every public event on its site that way through GH Archive: about a gigabyte per hour. Suppose you want to know which repositories received the most stars over eight hours. That is 7.6 GB of JSON, 2.2 million events. … Continue reading Reading JSON at 277 GB/s in Python]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
         </author>
     </entry>
 </feed>
