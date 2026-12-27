@@ -1,10 +1,157 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T03:35:18.869Z</id>
+    <id>urn:2026-12-27T04:12:59.580Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T03:35:18.869Z</updated>
+    <updated>2026-12-27T04:12:59.580Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[A C++ compiler that is 40 times faster than GCC]]></title>
+        <id>http://lemire.me/blog/?p=23824</id>
+        <link href="https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/"/>
+        <updated>2026-12-26T18:54:53.000Z</updated>
+        <summary type="html"><![CDATA[A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and … Continue reading A C++ compiler that is 40 times faster than GCC]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open source, by invitation]]></title>
+        <id>http://lemire.me/blog/?p=23819</id>
+        <link href="https://lemire.me/blog/2026/12/24/open-source-by-invitation/"/>
+        <updated>2026-12-24T21:16:18.000Z</updated>
+        <summary type="html"><![CDATA[In a previous post, I explained that I receive too many code contributions (pull requests). It is draining all my attention. Each day. Every day. What to do? Some folks suggested that I delegate to an AI. But it has problems. Am I expected to be held responsible if my AI agent introduces a backdoor … Continue reading Open source, by invitation]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The pull request explosion]]></title>
+        <id>http://lemire.me/blog/?p=23814</id>
+        <link href="https://lemire.me/blog/2026/12/24/the-pull-request-explosion/"/>
+        <updated>2026-12-24T13:10:42.000Z</updated>
+        <summary type="html"><![CDATA[I am very active on GitHub. It is where I publish my research, effectively. I love interacting with all the great engineers in the world. I maintain many open-source projects. You could say that I take GitHub seriously. Currently, in terms of how many followers I have, I am ranked 469th in the world, 8th … Continue reading The pull request explosion]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dune 3 is an imperfect movie]]></title>
+        <id>http://lemire.me/blog/?p=23810</id>
+        <link href="https://lemire.me/blog/2026/12/22/dune-3-is-an-imperfect-movie/"/>
+        <updated>2026-12-22T18:49:34.000Z</updated>
+        <summary type="html"><![CDATA[Last night, I went to see Dune 3 (Dune: Part Three). Denis Villeneuve is a fellow Quebecker, so I have to go see his movies. I really wanted to like it, but it is an imperfect movie. Don’t get me wrong. It is a Villeneuve movie, so it is marvellous visually. The world building is … Continue reading Dune 3 is an imperfect movie]]></summary>
+        <author>
+            <name>Daniel Lemire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Playlist: 2026 Favourites]]></title>
+        <id>https://abhinavsarkar.net/notes/2026-playlist-favourites/?mtm_campaign=feed</id>
+        <link href="https://abhinavsarkar.net/notes/2026-playlist-favourites/?mtm_campaign=feed"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Here is a playlist of songs that I loved in 2026.
+Song 2 – Blur
+Digital Love – Daft Punk
+Stuck on the puzzle – Alex Turner
+Heroes – David Bowie
+The Mother We Share – CHVRCHES
+Ode To The Mets – The Strokes
+Helena Beat – Foster The People
+Don’t Stop Believin’ – Journey
+Black Sheep – Metric
+Congratulations – MGMT
+Cornerstone – Arctic Monkeys
+Pehla Nasha – Udit Narayan, Sadhana Sargam
+Yoshimi Battles the Pink Robots, Pt. 1 – The Flaming Lips
+Dhaani – Strings
+Nightcall – Kavinsky
+Last Train to London – Electric Light Orchestra
+The Three of Us – Streetlight Manifesto
+DARE – Gorillaz, feat. Shaun Ryder & Roses Gabor
+Ones Who Love You – Alvvays
+Scar Tissue – Red Hot Chili Peppers
+Cape Cod Kwassa Kwassa – Vampire Weekend
+She’s Kerosene – The Interrupters
+Rudy, a Message to You – Dandy Livingstone
+Sunset – The Midnight
+Chasing Cars – Snow Patrol
+Listen: On Spotify • On YouTube Music
+
+Thanks for reading this post via feed. Feeds are great, and you're great for using them. ♥
+This post was originally published on abhinavsarkar.net.
+Like, repost, or comment on:
+
+
+
+
+My website
+
+Read more of my posts and notes.]]></summary>
+        <author>
+            <name>Notes on abhinavsarkar.net</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Real-Time Ads Entity Graph]]></title>
+        <id>https://medium.com/p/68e747e53371</id>
+        <link href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"/>
+        <updated>2026-12-21T18:20:37.000Z</updated>
+        <author>
+            <name>Netflix Technology Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters]]></title>
+        <id>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</id>
+        <link href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"/>
+        <updated>2026-12-21T18:12:39.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by Liquid AI on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano]]></title>
+        <id>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</id>
+        <link href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"/>
+        <updated>2026-12-21T17:08:49.000Z</updated>
+        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
+        <author>
+            <name>Hugging Face - Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to write a WebAssembly plugin for Prospero]]></title>
+        <id>https://nullprogram.com/blog/2026/12/20/</id>
+        <link href="https://nullprogram.com/blog/2026/12/20/"/>
+        <updated>2026-12-20T22:12:12.000Z</updated>
+        <summary type="html"><![CDATA[Prospero gained many features since its announcement — sandboxing,
+chart and LaTeX rendering, file viewer, serverless inference, terminal,
+voice control, native agent PDF reading, and more. This article is about
+the new plugin system, to extend the harness to suit your needs. Instead
+of an extension language of my choosing, Prospero runs WebAssembly 3.0
+modules — including exceptions, 64-bit memory, and garbage collection — so
+users can write plugins in whatever language they please: C, C++, Rust,
+Go, Java, C#, Lua, even MoonBit. Plugins run on a new Wasm runtime,
+Swashm, written to spec in my freestanding personal style.
+Early in development I considered Lua because it’s well established and
+friendly to embedding. But how well would it deal with a complex plugin?
+What if a plugin provides…]]></summary>
+        <author>
+            <name>null program</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Working on My Website in 2026]]></title>
+        <id>https://abhinavsarkar.net/notes/2026-website-work/?mtm_campaign=feed</id>
+        <link href="https://abhinavsarkar.net/notes/2026-website-work/?mtm_campaign=feed"/>
+        <updated>2026-12-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>My website, the one you are on right now<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>, is my biggest personal project. To be more accurate, the project is the bespoke static site generator (SSG) that creates the website. At this point, it exceeds twelve thousand lines of Haskell, two thousand lines of HTML and JS each, five thousand lines of CSS, and a thousand lines of Nix. Working on it, tweaking it, improving it, and adding new features is a lot of fun for me. <a href="https://abhinavsarkar.net/notes/2025-website-work/">Last year</a> I wrote about the work I did, and I’m continuing the practice for this year in this note. Let’s go quarter-by-quarter.</p>]]></summary>
+        <author>
+            <name>Notes on abhinavsarkar.net</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Generative Recommendation at Netflix with Semantic IDs]]></title>
         <id>https://medium.com/p/8626c8d802f4</id>
@@ -87,9 +234,7 @@ Thanks for reading this post via feed. Feeds are great, and you're great for usi
 This post was originally published on abhinavsarkar.net.
 Like, repost, or comment on:
 
-
-
-
+Fediverse
 My website
 
 Read more of my posts and notes.]]></summary>
@@ -130,16 +275,6 @@ Twent…]]></summary>
         <summary type="html"><![CDATA[Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens. In July I measured how many cache lines one core can keep in flight. AMD was the king. … Continue reading With Zen 6, AMD remains the memory-level parallelism champion]]></summary>
         <author>
             <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters]]></title>
-        <id>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</id>
-        <link href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"/>
-        <updated>2026-12-18T05:00:13.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
         </author>
     </entry>
     <entry>
@@ -324,15 +459,17 @@ Check out if the package manager of your OS already ships version 2.4.4 or
 install it as described here.
 If you have installed a previous version of Nim using choosenim,
 getting Nim 2.4.4 is as easy as:
+
 $ choosenim update self
 $ choosenim update stable
+
 
 Alternatively, you can download Nim 2.4.4 from
 our nightlies builds.
 Bugfixes
 Fixed “Regression from refc to ORC in case object initialization triggering stack materialization”
 (#26711)
-Fixed “system/inclrtl ha…]]></summary>
+Fixed “system/inclrtl …]]></summary>
         <author>
             <name>Nim Programming Language</name>
         </author>
@@ -353,7 +490,8 @@ Check out if the package manager of your OS already ships version 2.2.16 or
 install it as described here.
 If you have installed a previous version of Nim using choosenim,
 getting Nim 2.2.16 is as easy as:
-$ choosenim updat…]]></summary>
+
+$ choosenim upda…]]></summary>
         <author>
             <name>Nim Programming Language</name>
         </author>
@@ -777,137 +915,6 @@ I have idle CPU cores, not idle walltime]]></summary>
         <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Safe, automated bug discovery and fixing with Prospero]]></title>
-        <id>https://nullprogram.com/blog/2026/11/27/</id>
-        <link href="https://nullprogram.com/blog/2026/11/27/"/>
-        <updated>2026-11-27T03:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Fuzz testing remains an effective tool for discovering software defects,
-more so than ever with AI agents driving, fixing bugs on the fly, clearing
-the way for deeper fuzzing, all unattended. My coding harness,
-Prospero, is particularly suited for this task via its unique deploy
-to container feature. With a bit of one-time prep work, you can run
-agents within a no-network Docker or Podman container with instructions to
-set up and run a fuzzing campaign on your repository. Any fallout from the
-agent or fuzzing campaign is safely trapped in the container, while bug
-fixes flow out freely. As far as I’m aware, Prospero is the only AI
-tooling with this capability.
-Fuzz testing has always risked its host. The whole point is to drive the
-target into undefined behavior, which may summon nasal demo…]]></summary>
-        <author>
-            <name>null program</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taking Trainium3 to the Track: Generating Videos with LTX-2.5]]></title>
-        <id>https://huggingface.co/blog/video-trainium3</id>
-        <link href="https://huggingface.co/blog/video-trainium3"/>
-        <updated>2026-11-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our textbook on machine learning and artificial intelligence is out]]></title>
-        <id>http://lemire.me/blog/2026/11/26/our-textbook-on-machine-learning-and-artificial-intelligence-is-out/</id>
-        <link href="https://lemire.me/blog/2026/11/26/our-textbook-on-machine-learning-and-artificial-intelligence-is-out/"/>
-        <updated>2026-11-26T22:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Robert Godin and I have a new book. The title is Introduction to Machine Learning and Artificial Intelligence with Python. The paperback came out today. It is 741 pages. The Kindle edition is there too. IWe wrote the book as a first course in a college program or at university, and for a programmer who … Continue reading Our textbook on machine learning and artificial intelligence is out]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Don’t be Andy Bernard]]></title>
-        <id>http://lemire.me/blog/?p=23741</id>
-        <link href="https://lemire.me/blog/2026/11/26/dont-be-andy-bernard/"/>
-        <updated>2026-11-26T15:39:37.000Z</updated>
-        <summary type="html"><![CDATA[People seek prestige but rarely think about what prestige is. Reputation is what enables trust between strangers. Pay on time and deliver the goods, and over time people prefer to trade with you. Reputation is valuable. Young people typically have little of it, so they struggle. Nobody trusts them yet. You acquire reputation over time, … Continue reading Don’t be Andy Bernard]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon]]></title>
-        <id>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</id>
-        <link href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"/>
-        <updated>2026-11-26T11:37:17.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by ggml-org on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems]]></title>
-        <id>https://huggingface.co/blog/training-swarms</id>
-        <link href="https://huggingface.co/blog/training-swarms"/>
-        <updated>2026-11-26T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Command-line JSON filtering at 20 GB/s]]></title>
-        <id>http://lemire.me/blog/?p=23737</id>
-        <link href="https://lemire.me/blog/2026/11/25/command-line-json-filtering-at-20-gb-s/"/>
-        <updated>2026-11-25T12:55:13.000Z</updated>
-        <summary type="html"><![CDATA[If you work with JSON on the command line, you probably use jq. You give it a filter, a small program in its own language, and it runs that filter on each JSON document. I generated a file of 1 GB with one tweet per line. That format is called NDJSON, and it is a … Continue reading Command-line JSON filtering at 20 GB/s]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000]]></title>
-        <id>https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</id>
-        <link href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"/>
-        <updated>2026-11-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cheaters are Innovators]]></title>
-        <id>https://lemire.me/blog/?p=23712</id>
-        <link href="https://lemire.me/blog/2026/11/24/cheaters-are-innovators/"/>
-        <updated>2026-11-24T14:58:38.000Z</updated>
-        <summary type="html"><![CDATA[If you seek approval above all else, you are unlikely to innovate outside the rigid bounds of the current system. But if you are willing to cheat, you can innovate. You do not convince traditional media or academic publishers to loosen up. You start your own site or a Substack, you build the audience directly. … Continue reading Cheaters are Innovators]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seeing the machine code of your Java program, with a few lines of Java]]></title>
-        <id>http://lemire.me/blog/?p=23731</id>
-        <link href="https://lemire.me/blog/2026/11/23/seeing-the-machine-code-of-your-java-program/"/>
-        <updated>2026-11-23T13:00:38.000Z</updated>
-        <summary type="html"><![CDATA[When I want to know why some Java code is slow, I usually reach for JMH. JMH is great to time a function. But a timing tells you how slow the code is, not why. For that, you need to see the machine code that the JIT compiler produced, and where the processor spends its … Continue reading Seeing the machine code of your Java program, with a few lines of Java]]></summary>
-        <author>
-            <name>Daniel Lemire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to build and maintain an agentic evaluation]]></title>
-        <id>https://huggingface.co/blog/agentic-evals</id>
-        <link href="https://huggingface.co/blog/agentic-evals"/>
-        <updated>2026-11-23T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Where You At?]]></title>
-        <id>https://abhinavsarkar.net/notes/2026-where-you-at/?mtm_campaign=feed</id>
-        <link href="https://abhinavsarkar.net/notes/2026-where-you-at/?mtm_campaign=feed"/>
-        <updated>2026-11-21T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>Answering the brilliant but daunting <a href="https://tanvibhakta.in/blog/where-you-at/" target="_blank" rel="noopener" title="Where you at?">questionnaire</a> created by <a href="https://tanvibhakta.in" target="_blank" rel="noopener">Tanvi</a> about the city I live in: <a href="https://en.wikipedia.org/wiki/Bengaluru" target="_blank" rel="noopener">Bengaluru</a>.</p>]]></summary>
-        <author>
-            <name>Notes on abhinavsarkar.net</name>
         </author>
     </entry>
 </feed>
